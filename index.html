@@ -2041,6 +2041,8 @@
   .ka-korjain b { color: var(--text); font-family: var(--mono); }
   .ka-korjain em { font-style: normal; color: var(--accent-text); }
   .ka-asemat { max-height: 160px !important; margin: 4px 0 6px; }
+  .ka-kuva { margin: 2px 0 10px; }
+  .ka-kuva .ku-ohjekuva { max-height: 170px; }
   .ka-tyhja { fill: var(--bg); stroke: var(--orange); stroke-width: 1.6; }
   /* ═══ TYÖSTÖ-välilehti ═══ */
   .ty-osio { display: none; }
@@ -2381,7 +2383,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.73</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2519,7 +2521,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.73</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2643,7 +2645,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.73</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2681,7 +2683,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.73</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2717,7 +2719,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.73</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2844,7 +2846,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.73</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2884,7 +2886,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.73</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2902,7 +2904,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.73</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3056,7 +3058,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.73</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3090,7 +3092,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.73</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3122,7 +3124,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.73</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3190,7 +3192,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.73</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3233,7 +3235,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.73</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3253,7 +3255,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.72</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.73</footer>
   </div>
 
 </div>
@@ -11725,12 +11727,58 @@ const KA_ESIMERKIT = [
   ['Käsiajo pakka 2', 'kasi', '2', { T: '9', Z: '2', D: '4' }]
 ];
 
+
+/* ---------- kenttäkohtainen kuva: kärki kappaleen keskiössä ---------- */
+const KA_KUVA_TEKSTI = {
+  Z: ['Z', p => 'Kärjen pää työkoordinaatistossa, Z0 = kappaleen otsa. ' + (p === '1' ? 'Z−2 = 2 mm keskiöön.' : 'Z2 = 2 mm keskiöön.')],
+  D: ['D', () => 'Työntövoima kN. Kärki pysähtyy, kun voima saavutetaan.'],
+  Q: ['Q', () => 'Toleranssi: kuinka kaukana työntöasemasta momentti saa laueta.'],
+  C: ['C', p => 'Paluuasema konekoordinaatissa. ' + (p === '1' ? 'Oletus 200, oltava yli lähestymisen (työntö + 10).' : 'Oletus työntö − 150, oltava alle lähestymisen (työntö − 10).')]
+};
+function kaKuvaSvg(p) {
+  const P2 = p === '2';
+  const x = v => P2 ? 320 - v : v;
+  const rect = (x0, y, w, h, cls) => '<rect x="' + (P2 ? 320 - x0 - w : x0) + '" y="' + y + '" width="' + w + '" height="' + h + '" class="' + cls + '"/>';
+  const poly = (pts, cls) => '<path d="M' + pts.map(q => x(q[0]) + ' ' + q[1]).join(' L') + ' Z" class="' + cls + '"/>';
+  const anc = a => !P2 ? a : (a === 'start' ? 'end' : a === 'end' ? 'start' : a);
+  const txt = (x0, y, t, cls, a) => '<text x="' + x(x0) + '" y="' + y + '" class="' + cls + '" text-anchor="' + anc(a || 'middle') + '">' + t + '</text>';
+  const line = (x1, y1, x2, y2, cls, ext) => '<line x1="' + x(x1) + '" y1="' + y1 + '" x2="' + x(x2) + '" y2="' + y2 + '" class="' + cls + '"' + (ext || '') + '/>';
+  const mitta = (x1, y1, x2, y2) => line(x1, y1, x2, y2, 'kk-mitta', ' marker-start="url(#kkN)" marker-end="url(#kkN)"');
+  return '<svg class="ku-ohjekuva" viewBox="0 0 320 150" role="img" aria-label="Kärki keskiössä">' + KK_DEFS +
+    '<rect x="0" y="0" width="320" height="150" class="kk-ilma"/>' +
+    rect(4, 22, 34, 106, 'kk-mat-sivu') + txt(6, 142, 'pakka ' + p, 'kk-pieni', 'start') +
+    rect(38, 42, 132, 66, 'kk-mat kk-reuna') + txt(92, 79, 'kappale', 'kk-pieni') +
+    poly([[170, 61], [146, 75], [170, 89]], 'kk-reika') +
+    '<g data-k="Q" class="vain">' + rect(138, 30, 24, 90, 'kk-tyovara') + txt(150, 26, '±Q', 'kk-teksti') + '</g>' +
+    poly([[150, 75], [192, 51], [192, 99]], 'kk-runko-kok') + rect(192, 48, 52, 54, 'kk-runko-kok') + rect(244, 60, 52, 30, 'kk-runko-kok') +
+    txt(244, 116, 'kärki', 'kk-pieni') +
+    line(140, 75, 310, 75, 'kk-keski') +
+    line(170, 30, 170, 136, 'kk-apu') + txt(176, 142, 'Z0 = otsa', 'kk-pieni', 'start') +
+    '<g data-k="Z" class="vain"><circle cx="' + x(150) + '" cy="75" r="3" class="kk-nuolenpaa"/>' + line(150, 78, 150, 132, 'kk-apu') + mitta(150, 128, 170, 128) +
+      txt(144, 132, P2 ? 'Z+' : 'Z−', 'kk-teksti', 'end') + '</g>' +
+    '<g data-k="D" class="vain">' + line(316, 75, 300, 75, 'kk-mitta', ' marker-end="url(#kkN)"') + line(316, 64, 300, 64, 'kk-mitta', ' marker-end="url(#kkN)"') + line(316, 86, 300, 86, 'kk-mitta', ' marker-end="url(#kkN)"') +
+      txt(314, 52, 'D kN', 'kk-teksti', 'end') + '</g>' +
+    '<g data-k="C" class="vain">' + line(200, 30, 304, 30, 'kk-mitta', ' marker-end="url(#kkN)"') + txt(252, 22, 'paluu C', 'kk-teksti') + '</g>' +
+    '</svg>';
+}
+function kaNaytaKuva(k) {
+  let el = document.getElementById('kaKuva');
+  const m = KA_KUVA_TEKSTI[k];
+  const inp = document.querySelector('#viewKarki input[data-ka="' + k + '"]');
+  const rivi = inp && inp.closest('.tyr');
+  if (!m || !rivi) { if (el) el.hidden = true; return; }
+  if (!el) { el = document.createElement('div'); el.id = 'kaKuva'; el.className = 'ku-ohjekuva-paneeli ka-kuva'; }
+  if (el.previousElementSibling !== rivi) rivi.after(el);
+  el.innerHTML = kaKuvaSvg(KA.pakka) + '<div class="ku-ohjekuva-teksti"><span>' + esc(m[1](KA.pakka)) + '</span><button type="button" class="ku-ohjekuva-sulje" aria-label="Sulje kuva">×</button></div>';
+  el.querySelectorAll('[data-k]').forEach(g => g.classList.toggle('kor', g.getAttribute('data-k') === m[0]));
+  el.hidden = false;
+}
 (function kaKuuntelijat() {
   const nak = document.getElementById('viewKarki');
   if (!nak) return;
   nak.addEventListener('focusin', e => {
     const inp = e.target.closest('input[data-ka]');
-    if (inp) { KA.aktiivi = inp.getAttribute('data-ka'); kaPaivita(); }
+    if (inp) { KA.aktiivi = inp.getAttribute('data-ka'); kaPaivita(); kaNaytaKuva(KA.aktiivi); }
   });
   nak.addEventListener('focusout', () => {
     setTimeout(() => {
@@ -11741,7 +11789,8 @@ const KA_ESIMERKIT = [
   nak.addEventListener('click', e => {
     const t = e.target;
     const kInp = t.closest('input[data-ka]');
-    if (kInp && KA.aktiivi !== kInp.getAttribute('data-ka')) { KA.aktiivi = kInp.getAttribute('data-ka'); kaPaivita(); }
+    if (kInp) { if (KA.aktiivi !== kInp.getAttribute('data-ka')) { KA.aktiivi = kInp.getAttribute('data-ka'); kaPaivita(); } kaNaytaKuva(KA.aktiivi); }
+    if (t.closest('#kaKuva .ku-ohjekuva-sulje')) { document.getElementById('kaKuva').hidden = true; return; }
     const os = t.closest('[data-kaosio]');
     if (os) { KA.osio = os.getAttribute('data-kaosio'); kaTallenna(); renderKarki(); window.scrollTo({ top: 0, behavior: 'instant' }); return; }
     const seg = t.closest('[data-kaseg]');
