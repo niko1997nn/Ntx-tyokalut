@@ -2042,6 +2042,13 @@
     #viewKiilaura .tulos-yla, #viewKarki .tulos-yla { position: sticky; top: calc(var(--tabbar-h, 52px) + 62px); z-index: 15; background: var(--bg); padding-bottom: 8px; }
     .ku-ohjekuva { max-height: 200px; }
   }
+  .sync-ohje { margin: -2px 0 12px; font-size: 13.5px; color: var(--text-dim); }
+  .sync-ohje summary { cursor: pointer; color: var(--accent-text); font-weight: 600; list-style: none; }
+  .sync-ohje summary::-webkit-details-marker { display: none; }
+  .sync-ohje summary::before { content: 'ⓘ '; }
+  .sync-ohje ol { margin: 8px 0 6px; padding-left: 20px; line-height: 1.6; }
+  .sync-ohje b { color: var(--text); }
+  .sync-ohje p { margin: 0; font-size: 12.5px; }
   /* ═══ KÄRKI ═══ */
   .ka-kutsu-otsikko { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin: 2px 0 3px; }
   .ka-kutsu-otsikko ~ .ka-kutsu-otsikko { margin-top: 10px; }
@@ -2391,7 +2398,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.84</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2528,7 +2535,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.84</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2652,7 +2659,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.84</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2690,7 +2697,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.84</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2726,7 +2733,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.84</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2852,7 +2859,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.84</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2892,7 +2899,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.84</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2910,7 +2917,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.84</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -2949,6 +2956,15 @@
       <section>
         <div class="section-label">Synkronointi <span class="scope laite">LAITE</span></div>
         <div class="edit-card">
+          <details class="sync-ohje" id="syncOhje">
+            <summary>Miten synkronointi otetaan käyttöön?</summary>
+            <ol>
+              <li>Pyydä asetuskoodi: <b>Niko K</b></li>
+              <li>Paina <b>Liitä asetukset</b> ja liitä koodi</li>
+              <li>Paina <b>Hae</b> – työkalut ja muut tiedot tulevat näkyviin</li>
+            </ol>
+            <p>Koodi tallentuu vain tähän laitteeseen, liitä se kerran per laite. Älä jaa koodia eteenpäin.</p>
+          </details>
           <div class="field-grid">
             <label class="full">Palvelimen osoite
               <input type="text" id="syncUrl" placeholder="Tyhjä – paina Liitä asetukset" autocomplete="off">
@@ -3064,7 +3080,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.84</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3098,7 +3114,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.84</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3130,7 +3146,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.84</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3198,7 +3214,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.84</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3241,7 +3257,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.84</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3261,7 +3277,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.83</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.84</footer>
   </div>
 
 </div>
@@ -9458,6 +9474,9 @@ function syncHae(hiljainen) {
     .finally(() => { hakuKesken = false; });
 }
 
+/* ohje auki, kun synkronointia ei ole vielä asetettu */
+(function () { const o = document.getElementById('syncOhje'); if (o && !(SYNC && SYNC.url && SYNC.key)) o.open = true; })();
+
 /* Asetukset tekstinä laitteelta toiselle, esim. viestillä */
 const syncCopyBtn  = document.getElementById('syncCopyBtn');
 const syncPasteBtn = document.getElementById('syncPasteBtn');
@@ -9485,6 +9504,7 @@ if (syncPasteBtn) {
         syncKeyInput.value = osat[2];
         saveSync();
         syncViesti('Asetukset otettu käyttöön. Paina Hae.', 'ok');
+        const so = document.getElementById('syncOhje'); if (so) so.open = false;
       });
   });
 }
