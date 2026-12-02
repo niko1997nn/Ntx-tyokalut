@@ -1381,6 +1381,8 @@
   .yh-btn { flex: none; width: 36px; height: 36px; border: none; border-radius: 10px; background: transparent; color: var(--text-dim); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; margin-left: 2px; }
   .yh-btn svg, .yh-rivi svg { width: 19px; height: 19px; }
   .yh-btn:active { background: var(--panel-2); }
+  .yh-btn + .yh-btn { margin-left: -4px; }
+  .yh-btn[hidden] { display: none; }
   .yleishaku { position: fixed; inset: 0; z-index: 290; background: rgba(0,0,0,.45); display: none; padding: calc(12px + env(safe-area-inset-top)) 12px 12px; }
   .yleishaku.auki { display: block; }
   .yh-laatikko { max-width: 560px; margin: 0 auto; background: var(--panel); border-radius: 14px; overflow: hidden; box-shadow: 0 12px 40px rgba(0,0,0,.3); }
@@ -2384,7 +2386,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.80</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2522,7 +2524,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.80</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2646,7 +2648,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.80</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2684,7 +2686,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.80</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2720,7 +2722,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.80</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2788,7 +2790,6 @@
         </div>
         <div class="section-card" id="tyKentat"></div>
         <button class="add-btn ty-tallenna" id="tyTallennaTyokalulle">Tallenna työkalulle…</button>
-        <button class="add-btn" id="tyTyhjenna">Tyhjennä laskin</button>
         <div class="note kaava" id="tyKaavat"></div>
       </div>
 
@@ -2847,7 +2848,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.80</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2887,7 +2888,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.80</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2905,7 +2906,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.80</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3059,7 +3060,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.80</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3093,7 +3094,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.80</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3125,7 +3126,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.80</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3193,7 +3194,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.80</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3236,7 +3237,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.80</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3256,7 +3257,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.79</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.80</footer>
   </div>
 
 </div>
@@ -10328,6 +10329,7 @@ function tyOmaKierre() {
 function renderTyosto() {
   document.querySelectorAll('#tyOsiot .filter-chip').forEach(b => b.classList.toggle('active', b.getAttribute('data-tyosio') === TY.osio));
   document.querySelectorAll('#viewTyosto .ty-osio').forEach(o => o.classList.toggle('auki', o.getAttribute('data-osio') === TY.osio));
+  if (typeof tyhPaivitaNappi === 'function') tyhPaivitaNappi();
   if (TY.osio === 'neuvoja') renderNeuvoja();
   else if (TY.osio === 'laskin') tyPiirraKentat();
   else if (TY.osio === 'arvot') { tyMateriaaliValinta(); document.getElementById('tyHalk').value = TY.D; tyPiirraArvot(); }
@@ -11144,7 +11146,6 @@ function renderKiilaura() {
     '</details>';
   h += '</div>';
   h += '<div id="kuTulos"></div>';
-  h += '<button type="button" class="add-btn" id="kuTyhjenna">Tyhjennä kentät</button>';
   juuri.innerHTML = h;
   kuPaivita();
   const kuva = document.getElementById('kuOhjeKuva');
@@ -11622,7 +11623,6 @@ function renderKarki() {
     kaRivi('kx', 'X', 'Korjain X (geom + kuluma)', 'mm', '') +
     '</details>';
   h += '</div><div id="kaTulos"></div>';
-  h += '<button type="button" class="add-btn" id="kaTyhjenna">Tyhjennä kentät</button>';
   juuri.innerHTML = h;
   kaPaivita();
 }
@@ -13655,6 +13655,7 @@ async function nvTallennaKorttiin() {
   toastAction('Tallennettu: T' + x.t + ' · ' + c.mat, 'Näytä', () => avaaTyokalu(x.uid));
 }
 
+
 /* ---------- Yleishaku: pieni suurennuslasi otsikossa ---------- */
 const YH_IKONI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
 document.querySelectorAll('.view > header .header-left').forEach(h => {
@@ -13662,6 +13663,75 @@ document.querySelectorAll('.view > header .header-left').forEach(h => {
   b.type = 'button'; b.className = 'yh-btn'; b.setAttribute('aria-label', 'Hae sovelluksesta'); b.innerHTML = YH_IKONI;
   h.appendChild(b);
 });
+
+/* ---------- Tyhjennä: pieni nappi laskureiden otsikossa, kumottavissa ---------- */
+const TYH_NAKYMAT = ['viewJawCalc', 'viewSP2Calc', 'viewTyosto', 'viewKiilaura', 'viewKarki'];
+const TYH_IKONI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 21-4.3-4.3a2.4 2.4 0 0 1 0-3.4l9.6-9.6a2.4 2.4 0 0 1 3.4 0l5.6 5.6a2.4 2.4 0 0 1 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>';
+TYH_NAKYMAT.forEach(id => {
+  const h = document.querySelector('#' + id + ' > header .header-left');
+  if (!h) return;
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'yh-btn tyh-btn'; b.title = 'Tyhjennä kentät'; b.setAttribute('aria-label', 'Tyhjennä kentät'); b.innerHTML = TYH_IKONI;
+  h.appendChild(b);
+});
+function tyhPaivitaNappi() {
+  const b = document.querySelector('#viewTyosto .tyh-btn');
+  if (b && typeof TY !== 'undefined') b.hidden = ['neuvoja', 'laskin', 'kierteet'].indexOf(TY.osio) === -1;
+}
+/* DOM-kentät avaimilla, jotta uudelleenpiirto ei katkaise kumoamista */
+function tyhKentat(juuri) {
+  return [...juuri.querySelectorAll('input')].filter(el => (el.inputMode === 'decimal' || el.type === 'number') && !el.readOnly && !el.disabled)
+    .map(el => el.id ? '#' + el.id : ['data-nv', 'data-ku', 'data-ka', 'data-kp'].map(a => el.hasAttribute(a) ? '[' + a + '="' + el.getAttribute(a) + '"]' : '').find(Boolean))
+    .filter(Boolean);
+}
+function tyhAseta(juuri, arvot) {
+  Object.keys(arvot).forEach(sel => {
+    const el = juuri.querySelector(sel);
+    if (!el || el.value === arvot[sel]) return;
+    el.value = arvot[sel];
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    el.dispatchEvent(new Event('change', { bubbles: true }));
+  });
+}
+function tyhjennaNakyma() {
+  const id = nykyinenNakyma();
+  const nak = document.getElementById(id);
+  if (!nak) return;
+  let kumoa;
+  if (id === 'viewKiilaura') {
+    const ennen = Object.assign({}, KU.v), p = {};
+    ['pika', 'kiiht', 'v28'].forEach(k => { if (KU.v[k]) p[k] = KU.v[k]; });   /* koneen arvot säilyvät */
+    KU.v = p; kuTallenna(); renderKiilaura();
+    kumoa = () => { KU.v = ennen; kuTallenna(); renderKiilaura(); };
+  } else if (id === 'viewKarki') {
+    const ennen = Object.assign({}, KA.v);
+    KA.v = {}; kaTallenna(); renderKarki();
+    kumoa = () => { KA.v = ennen; kaTallenna(); renderKarki(); };
+  } else if (id === 'viewTyosto' && TY.osio === 'neuvoja') {
+    const nv = nvTila(), ennen = JSON.parse(JSON.stringify(nv));
+    nak.querySelectorAll('input[data-nv]').forEach(el => { nv[el.getAttribute('data-nv')] = ''; });
+    nv.vcSaato = '0'; nv.fSaato = '0';
+    tallennaTy(); renderNeuvoja();
+    kumoa = () => { TY.nv = ennen; tallennaTy(); renderNeuvoja(); };
+  } else if (id === 'viewTyosto' && TY.osio === 'laskin') {
+    const tila = TY.tila, ennen = Object.assign({}, TY.k[tila] || {});
+    TY.k[tila] = {}; tallennaTy(); tyPiirraKentat();
+    kumoa = () => { TY.k[tila] = ennen; tallennaTy(); tyPiirraKentat(); };
+  } else {
+    const juuri = id === 'viewTyosto' ? nak.querySelector('.ty-osio.auki') : nak;
+    if (!juuri) return;
+    const ennen = {};
+    tyhKentat(juuri).forEach(sel => { ennen[sel] = juuri.querySelector(sel).value; });
+    const tyhjat = {}; Object.keys(ennen).forEach(k => { tyhjat[k] = ''; });
+    tyhAseta(juuri, tyhjat);
+    kumoa = () => tyhAseta(juuri, ennen);
+  }
+  toastAction('Kentät tyhjennetty', 'Kumoa', () => { kumoa(); if (typeof kohdistaEkaKentta === 'function') kohdistaEkaKentta(id); });
+  if (typeof kohdistaEkaKentta === 'function') kohdistaEkaKentta(id);
+}
+document.addEventListener('click', e => {
+  if (e.target.closest && e.target.closest('.tyh-btn')) { e.stopPropagation(); tyhjennaNakyma(); }
+}, true);
 function yhAvaa() {
   let el = document.getElementById('yleishaku');
   if (!el) {
@@ -13704,7 +13774,7 @@ function yhHae() {
     : '<div class="yh-vihje">Ei osumia.</div>';
 }
 document.addEventListener('click', e => {
-  if (e.target.closest && e.target.closest('.yh-btn')) { yhAvaa(); return; }
+  if (e.target.closest && e.target.closest('.yh-btn:not(.tyh-btn)')) { yhAvaa(); return; }
   const r = e.target.closest && e.target.closest('[data-yh]');
   if (!r) return;
   const laji = r.getAttribute('data-yh'), id = r.getAttribute('data-yhid');
