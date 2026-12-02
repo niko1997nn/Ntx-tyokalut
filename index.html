@@ -2384,7 +2384,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.78</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2522,7 +2522,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.78</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2646,7 +2646,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.78</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2684,7 +2684,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.78</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2720,7 +2720,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.78</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2847,7 +2847,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.78</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2887,7 +2887,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.78</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2905,7 +2905,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.78</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3059,7 +3059,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.78</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3093,7 +3093,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.78</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3125,7 +3125,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.78</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3193,7 +3193,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.78</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3236,7 +3236,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.78</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3256,7 +3256,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.77</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.78</footer>
   </div>
 
 </div>
@@ -3940,6 +3940,7 @@ function showView(id, sailytaVieritys) {
   if (id === 'viewKappaleet' && typeof renderKappaleet === 'function' && typeof KAPPALEET !== 'undefined') renderKappaleet();
   if (id === 'viewKiilaura' && typeof renderKiilaura === 'function' && typeof KU !== 'undefined') renderKiilaura();
   if (id === 'viewKarki' && typeof renderKarki === 'function' && typeof KA !== 'undefined') renderKarki();
+  if (typeof kohdistaEkaKentta === 'function') kohdistaEkaKentta(id);
   if (typeof paivitaTabbarKorkeus === 'function') paivitaTabbarKorkeus();
   tallennaNakyma();
   if (vaihtuu) historiaLisaa(id);
@@ -11432,7 +11433,7 @@ window.addEventListener('scroll', () => { const el = document.getElementById('ku
   if (!nak) return;
   nak.addEventListener('focusin', e => {
     const inp = e.target.closest('input[data-ku]');
-    if (inp) { KU.aktiivi = inp.getAttribute('data-ku'); kuPaivita(); kuNaytaKuva(KU.aktiivi); }
+    if (inp) { KU.aktiivi = inp.getAttribute('data-ku'); kuPaivita(); if (!window.__autoKohd) kuNaytaKuva(KU.aktiivi); }
   });
   nak.addEventListener('focusout', () => {
     setTimeout(() => {
@@ -11785,7 +11786,7 @@ function kaNaytaKuva(k) {
   if (!nak) return;
   nak.addEventListener('focusin', e => {
     const inp = e.target.closest('input[data-ka]');
-    if (inp) { KA.aktiivi = inp.getAttribute('data-ka'); kaPaivita(); kaNaytaKuva(KA.aktiivi); }
+    if (inp) { KA.aktiivi = inp.getAttribute('data-ka'); kaPaivita(); if (!window.__autoKohd) kaNaytaKuva(KA.aktiivi); }
   });
   nak.addEventListener('focusout', () => {
     setTimeout(() => {
@@ -11819,28 +11820,101 @@ function kaNaytaKuva(k) {
 })();
 
 
-/* Tab hyppää vain kirjoitettaviin kenttiin (napit, valinnat ja ohjekuvat ohitetaan) */
-(function tabVainKenttiin() {
+/* Näppäimistö kentissä:
+   Tab / Enter → seuraava kirjoitettava kenttä (napit ja valinnat ohitetaan), viimeisessä Enter kopioi kutsun
+   ↑ ↓ laskureissa askel 0,5 mm (T-numero 1), laskutoimitus kenttään "120-35,5" lasketaan valmiiksi
+   välilehteä avattaessa ensimmäinen kenttä aktiiviseksi (vain hiiri/näppäimistö) */
+(function nappaimistoKentissa() {
   const OHITA = /^(hidden|checkbox|radio|range|button|submit|reset|file|color|image)$/i;
   const kentta = el => el && (el.tagName === 'TEXTAREA' || (el.tagName === 'INPUT' && !OHITA.test(el.type)));
-  document.addEventListener('keydown', e => {
-    if (e.key !== 'Tab' || e.altKey || e.ctrlKey || e.metaKey) return;
+  const numKentta = el => el && el.tagName === 'INPUT' && (el.inputMode === 'decimal' || el.type === 'number');
+  const LASKURIT = ['viewJawCalc', 'viewSP2Calc', 'viewKiilaura', 'viewKarki'];
+  const kentat = nak => [...nak.querySelectorAll('input, textarea')].filter(el => kentta(el) && !el.disabled && !el.readOnly && el.offsetWidth > 0 && !el.closest('details:not([open])') && getComputedStyle(el).visibility !== 'hidden');
+  const kohdista = k => { k.focus(); if (k.select) try { k.select(); } catch (er) {} };
+  const laukaise = el => { el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); };
+
+  /* pieni laskin: + - * / ( ), pilkku tai piste */
+  function laske(teksti) {
+    const s = String(teksti).replace(/\s+/g, '').replace(/,/g, '.');
+    if (!/^[-+*/().\d]+$/.test(s) || !/\d[-+*/(]|[)*/]/.test(s.replace(/^[-+]/, ''))) return null;
+    let i = 0;
+    const luku = () => { const m = /^\d*\.?\d+|^\d+\.?/.exec(s.slice(i)); if (!m) throw 0; i += m[0].length; return parseFloat(m[0]); };
+    const tekija = () => {
+      if (s[i] === '-') { i++; return -tekija(); }
+      if (s[i] === '+') { i++; return tekija(); }
+      if (s[i] === '(') { i++; const v = summa(); if (s[i] !== ')') throw 0; i++; return v; }
+      return luku();
+    };
+    const tulo = () => { let v = tekija(); while (s[i] === '*' || s[i] === '/') { const o = s[i++]; const b = tekija(); v = o === '*' ? v * b : v / b; } return v; };
+    const summa = () => { let v = tulo(); while (s[i] === '+' || s[i] === '-') { const o = s[i++]; const b = tulo(); v = o === '+' ? v + b : v - b; } return v; };
+    try { const v = summa(); return i === s.length && isFinite(v) ? Math.round(v * 10000) / 10000 : null; } catch (e) { return null; }
+  }
+  function laskeKentta(el) {
+    if (!el || el.type === 'number' || !numKentta(el)) return false;
+    const v = laske(el.value);
+    if (v == null) return false;
+    el.value = String(v).replace('.', String(el.value).indexOf(',') !== -1 ? ',' : '.');
+    return true;
+  }
+  document.addEventListener('change', e => { if (laskeKentta(e.target)) e.target.dispatchEvent(new Event('input', { bubbles: true })); }, true);
+
+  function siirry(e, taakse) {
     const nak = document.querySelector('.view.active');
     const a = document.activeElement;
-    if (!nak || (a && a !== document.body && !nak.contains(a))) return;   /* dialogit ja kerrokset omalla logiikalla */
-    const lista = [...nak.querySelectorAll('input, textarea')].filter(el => kentta(el) && !el.disabled && !el.readOnly && el.offsetWidth > 0 && !el.closest('details:not([open])') && getComputedStyle(el).visibility !== 'hidden');
-    if (!lista.length) return;
+    if (!nak || (a && a !== document.body && !nak.contains(a))) return false;   /* dialogit ja kerrokset omalla logiikalla */
+    const lista = kentat(nak);
+    if (!lista.length) return false;
     e.preventDefault();
     let i;
-    if (kentta(a) && lista.includes(a)) i = lista.indexOf(a) + (e.shiftKey ? -1 : 1);
+    if (kentta(a) && lista.includes(a)) i = lista.indexOf(a) + (taakse ? -1 : 1);
     else if (a && a !== document.body) {
       const j = lista.findIndex(el => a.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
-      i = e.shiftKey ? (j < 0 ? lista.length : j) - 1 : (j < 0 ? 0 : j);
-    } else i = e.shiftKey ? lista.length - 1 : 0;
-    const k = lista[(i + lista.length) % lista.length];
-    k.focus();
-    if (k.select) try { k.select(); } catch (er) {}
+      i = taakse ? (j < 0 ? lista.length : j) - 1 : (j < 0 ? 0 : j);
+    } else i = taakse ? lista.length - 1 : 0;
+    /* Enter viimeisessä kentässä: kopioi kutsu */
+    if (e.key === 'Enter' && i >= lista.length) {
+      if (laskeKentta(a)) laukaise(a);
+      const kop = nak.id === 'viewKiilaura' ? nak.querySelector('.ku-kopioi') : nak.id === 'viewKarki' ? nak.querySelector('.ku-kopioi[data-kakopioi="0"]') : null;
+      if (kop) { kop.click(); a.select && a.select(); return true; }
+    }
+    kohdista(lista[(i + lista.length) % lista.length]);
+    return true;
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'Tab') { siirry(e, e.shiftKey); return; }
+    const a = e.target;
+    if (e.key === 'Enter' && !e.shiftKey && numKentta(a) && !e.isComposing) { siirry(e, false); return; }
+    if ((e.key === 'ArrowUp' || e.key === 'ArrowDown') && numKentta(a)) {
+      const nak = a.closest('.view.active');
+      if (!nak || LASKURIT.indexOf(nak.id) === -1) return;
+      laskeKentta(a);
+      const nyt = String(a.value).trim() === '' ? 0 : Number(String(a.value).replace(',', '.'));
+      if (!isFinite(nyt)) return;
+      e.preventDefault();
+      const askel = a.getAttribute('data-ka') === 'T' ? 1 : (e.shiftKey ? 5 : 0.5);
+      const uusi = Math.round((nyt + (e.key === 'ArrowUp' ? askel : -askel)) * 10000) / 10000;
+      const pilkulla = String(a.value).indexOf(',') !== -1;
+      a.value = a.getAttribute('data-ka') === 'T' ? String(Math.max(0, uusi)) : (pilkulla ? String(uusi).replace('.', ',') : String(uusi));
+      laukaise(a);
+    }
   });
+
+  /* välilehteä avattaessa ensimmäinen tyhjä kenttä aktiiviseksi – vain tietokoneella */
+  const hiiri = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  window.kohdistaEkaKentta = function (id) {
+    if (!hiiri || LASKURIT.indexOf(id) === -1) return;
+    setTimeout(() => {
+      const nak = document.getElementById(id);
+      if (!nak || !nak.classList.contains('active')) return;
+      const a = document.activeElement;
+      if (a && a !== document.body && nak.contains(a) && kentta(a)) return;
+      const lista = kentat(nak);
+      const k = lista.find(el => String(el.value).trim() === '') || lista[0];
+      if (k) { window.__autoKohd = true; try { kohdista(k); } finally { window.__autoKohd = false; } }
+    }, 60);
+  };
 })();
 (function tyKuuntelijat() {
   const v = document.getElementById('viewTyosto');
