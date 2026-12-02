@@ -2384,7 +2384,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.77</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2522,7 +2522,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.77</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2646,7 +2646,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.77</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2684,7 +2684,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.77</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2720,7 +2720,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.77</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2847,7 +2847,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.77</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2887,7 +2887,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.77</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2905,7 +2905,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.77</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3059,7 +3059,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.77</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3093,7 +3093,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.77</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3125,7 +3125,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.77</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3193,7 +3193,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.77</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3236,7 +3236,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.77</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3256,7 +3256,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.76</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.77</footer>
   </div>
 
 </div>
@@ -11818,6 +11818,30 @@ function kaNaytaKuva(k) {
   nak.addEventListener('change', syote);
 })();
 
+
+/* Tab hyppää vain kirjoitettaviin kenttiin (napit, valinnat ja ohjekuvat ohitetaan) */
+(function tabVainKenttiin() {
+  const OHITA = /^(hidden|checkbox|radio|range|button|submit|reset|file|color|image)$/i;
+  const kentta = el => el && (el.tagName === 'TEXTAREA' || (el.tagName === 'INPUT' && !OHITA.test(el.type)));
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Tab' || e.altKey || e.ctrlKey || e.metaKey) return;
+    const nak = document.querySelector('.view.active');
+    const a = document.activeElement;
+    if (!nak || (a && a !== document.body && !nak.contains(a))) return;   /* dialogit ja kerrokset omalla logiikalla */
+    const lista = [...nak.querySelectorAll('input, textarea')].filter(el => kentta(el) && !el.disabled && !el.readOnly && el.offsetWidth > 0 && !el.closest('details:not([open])') && getComputedStyle(el).visibility !== 'hidden');
+    if (!lista.length) return;
+    e.preventDefault();
+    let i;
+    if (kentta(a) && lista.includes(a)) i = lista.indexOf(a) + (e.shiftKey ? -1 : 1);
+    else if (a && a !== document.body) {
+      const j = lista.findIndex(el => a.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
+      i = e.shiftKey ? (j < 0 ? lista.length : j) - 1 : (j < 0 ? 0 : j);
+    } else i = e.shiftKey ? lista.length - 1 : 0;
+    const k = lista[(i + lista.length) % lista.length];
+    k.focus();
+    if (k.select) try { k.select(); } catch (er) {}
+  });
+})();
 (function tyKuuntelijat() {
   const v = document.getElementById('viewTyosto');
   if (!v) return;
