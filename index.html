@@ -2398,7 +2398,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.86</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2535,7 +2535,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.86</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2659,7 +2659,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.86</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2697,7 +2697,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.86</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2733,7 +2733,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.86</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2859,7 +2859,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.86</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2899,7 +2899,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.86</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2917,7 +2917,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.86</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3080,7 +3080,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.86</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3114,7 +3114,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.86</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3146,7 +3146,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.86</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3214,7 +3214,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.86</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3257,7 +3257,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.86</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3277,7 +3277,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.85</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.86</footer>
   </div>
 
 </div>
@@ -11602,6 +11602,7 @@ function kaLaske() {
   }
   if (isFinite(o.z32) && (p === '1' ? o.c <= o.z32 : o.c >= o.z32)) hal(4);
   if (!o.halytys && !o.puuttuu.length) o.ok = true;
+  if (isFinite(D) && D > 5 && D <= 10) o.huom.push('D yli 5 kN – normaali alue 1,5–5 kN.');
   if (kr && !kr.virhe && kr.pitka && p === '2' && kr.k < 30) o.huom.push('Koko T-koodissa korjain menee sellaisenaan (ei +30).');
   if (kasi && p === '2') o.huom.push('Pakka 2: makro kiinnittää A-akselin (M578), lopetus vapauttaa (M579).');
   if (kasi ? !KA_TESTATTU.kasi : (p === '2' && !KA_TESTATTU.auto2)) o.huom.push((kasi ? 'O6009/O6010' : 'O6007/O6008') + ' ei vielä testattu koneella – aja varovasti.');
@@ -11659,7 +11660,7 @@ function renderKarki() {
     kaRivi('T', 'T', 'Asema tai koko T-koodi', '', '4') +
     '<div class="ka-korjain" id="kaKorjain"></div>' +
     kaRivi('Z', 'Z', 'Työntöasema (kärjen pää)', 'mm', '') +
-    kaRivi('D', 'D', 'Työntövoima 1,5–10', 'kN', '') + '</div>';
+    kaRivi('D', 'D', 'Työntövoima 1,5–5', 'kN', '') + '</div>';
   h += '<details class="tyg ku-lisa"' + (lisaAuki ? ' open' : '') + '><summary class="tyg-otsikko"><span>Lisäasetukset</span></summary>' +
     kaRivi('Q', 'Q', 'Työntötoleranssi', 'mm', '3') +
     kaRivi('C', 'C', 'Paluuasema Z (kone)', 'mm', p === '1' ? '200' : 'auto') +
