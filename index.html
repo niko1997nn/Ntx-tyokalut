@@ -2434,7 +2434,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.03</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2571,7 +2571,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.03</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2695,7 +2695,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.03</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2733,7 +2733,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.03</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2769,7 +2769,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.03</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2895,7 +2895,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.03</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2935,7 +2935,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.03</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2953,7 +2953,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.03</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3116,7 +3116,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.03</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3150,7 +3150,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.03</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3182,7 +3182,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.03</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3250,7 +3250,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.03</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3293,7 +3293,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.03</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3313,7 +3313,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.02</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.03</footer>
   </div>
 
 </div>
@@ -11118,7 +11118,7 @@ function kuSimRakenna(v, o) {
   let rBot = Math.min(seina(zMin), turva - hammas) - Math.max(2, 0.7 * (rTop - turva));
   if ((rTop - rBot) > (zMax - zMin) * 0.6) rBot = rTop - (zMax - zMin) * 0.6;
   return { R, K, Z, b1, rb, turva, seina, cFace, vedot, tz, Dr, Hr, runko, zMin, zMax, rTop, rBot, kk, Rk, J: kuLuku(v.J),
-    a: A.a, aikaS: A.aikaS, kesto: vedot.reduce((s, x) => s + x.kesto, 0), nVedot: A.vedot, nV: A.V, yAsemat: A.yAsemat, M: A.M, viistevedot: A.viistevedot, tyyppi: o.tyyppi };
+    a: A.a, tvR: kuLuku(KU.v.tv) > 0 ? kuLuku(KU.v.tv) / 2 : 0, tvO: kuLuku(KU.v.Rv) > 0 ? kuLuku(KU.v.Rv) : 0, aikaS: A.aikaS, kesto: vedot.reduce((s, x) => s + x.kesto, 0), nVedot: A.vedot, nV: A.V, yAsemat: A.yAsemat, M: A.M, viistevedot: A.viistevedot, tyyppi: o.tyyppi };
 }
 
 function kuSimHTML(pieni, v, o) {
@@ -11131,7 +11131,14 @@ function kuSimHTML(pieni, v, o) {
   const polku = pts => 'M' + pts.map(p => X(p[0]) + ' ' + Y(p[1])).join(' L');
   /* kappale: materiaali reiän pinnasta ylös, otsaan R asti */
   const zTaka = S.tyyppi === 'kartio' && !(S.Rk > 0) ? S.Z + 3 : S.zMin;   /* kartio ilman J:tä: ura menee läpi, kuvassa veto 3 mm takaotsan yli */
-  let mat = 'M' + X(zTaka) + ' ' + Y(S.rTop) + ' L' + X(S.R) + ' ' + Y(S.rTop) + ' L' + X(S.R) + ' ' + Y(S.seina(S.R)) + ' L' + X(zTaka) + ' ' + Y(S.seina(zTaka)) + 'Z';
+  const zEtu = S.R + S.tvO;                                            /* nykyinen otsa: valmis otsa R + otsan työvara */
+  let mat = 'M' + X(zTaka) + ' ' + Y(S.rTop) + ' L' + X(zEtu) + ' ' + Y(S.rTop) + ' L' + X(zEtu) + ' ' + Y(S.seina(zEtu)) + ' L' + X(zTaka) + ' ' + Y(S.seina(zTaka)) + 'Z';
+  /* työvarat oranssilla: otsa R…R+Rv ja reiän seinä nykyisestä valmiiseen (tv/2) */
+  let tyovarat = '';
+  if (S.tvO > 0) tyovarat += '<rect x="' + X(S.R) + '" y="' + Y(S.rTop) + '" width="' + (S.tvO * s).toFixed(1) + '" height="' + ((S.rTop - S.seina(zEtu)) * s).toFixed(1) + '" class="kk-tyovara"/>' +
+    '<line x1="' + X(S.R) + '" y1="' + Y(S.rTop) + '" x2="' + X(S.R) + '" y2="' + Y(S.seina(S.R)) + '" class="kk-valmis"/>';
+  if (S.tvR > 0) tyovarat += '<path d="M' + X(zTaka) + ' ' + Y(S.seina(zTaka)) + ' L' + X(zEtu) + ' ' + Y(S.seina(zEtu)) + ' L' + X(zEtu) + ' ' + Y(S.seina(zEtu) + S.tvR) + ' L' + X(zTaka) + ' ' + Y(S.seina(zTaka) + S.tvR) + 'Z" class="kk-tyovara"/>' +
+    '<path d="M' + X(zTaka) + ' ' + Y(S.seina(zTaka) + S.tvR) + ' L' + X(zEtu) + ' ' + Y(S.seina(zEtu) + S.tvR) + '" class="kk-valmis"/>';
   const poisto = S.vedot.map((ve, i) => {
     const p = ve.leikkaus, a = p[0], b = p[p.length - 1];
     return '<path class="kusim-poisto" data-i="' + i + '" d="' + polku(p) + ' L' + X(b[0]) + ' ' + Y(S.turva - 1) + ' L' + X(a[0]) + ' ' + Y(S.turva - 1) + 'Z" style="display:none"/>';
@@ -11142,23 +11149,22 @@ function kuSimHTML(pieni, v, o) {
   let svg = '<svg class="kusim-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Kiilauran vedot sivulta">' + KK_DEFS +
     '<rect x="0" y="0" width="' + W + '" height="' + H + '" class="kk-ilma"/>' +
     '<clipPath id="kusimMat"><path d="' + mat + '"/></clipPath>' +
-    '<path d="' + mat + '" class="kk-mat"/><g clip-path="url(#kusimMat)">' + poisto + '<path id="kusimNyt" class="kusim-poisto" d=""/></g>' +
+    '<path d="' + mat + '" class="kk-mat"/>' + tyovarat + '<g clip-path="url(#kusimMat)">' + poisto + '<path id="kusimNyt" class="kusim-poisto" d=""/></g>' +
     '<clipPath id="kusimKpl"><rect x="0" y="0" width="' + X(S.R) + '" height="' + H + '"/></clipPath>' +
     '<path d="' + polku(viim) + '" class="kusim-valmis" clip-path="url(#kusimKpl)"/>' +
-    '<line x1="' + X(S.R) + '" y1="' + Y(S.rTop) + '" x2="' + X(S.R) + '" y2="' + Y(S.seina(S.R)) + '" class="kk-otsa"/>' +
+    '<line x1="' + X(zEtu) + '" y1="' + Y(S.rTop) + '" x2="' + X(zEtu) + '" y2="' + Y(S.seina(zEtu)) + '" class="kk-otsa"/>' +
     /* takaotsa: pystyviiva kappaleen perään, takana tyhjää */
     (zTaka !== S.zMin ? '<rect x="0" y="0" width="' + X(zTaka) + '" height="' + H + '" class="kusim-ulko"/>' +
       '<line x1="' + X(zTaka) + '" y1="' + Y(S.rTop) + '" x2="' + X(zTaka) + '" y2="' + Y(S.seina(zTaka)) + '" class="kk-otsa"/>' : '') +
-    '<path d="M' + X(zTaka) + ' ' + Y(S.seina(zTaka)) + ' L' + X(S.R) + ' ' + Y(S.seina(S.R)) + '" class="kk-viiva"/>' +
+    '<path d="M' + X(zTaka) + ' ' + Y(S.seina(zTaka)) + ' L' + X(zEtu) + ' ' + Y(S.seina(zEtu)) + '" class="kk-viiva"/>' +
     '<line x1="' + X(S.zMin) + '" y1="' + Y(S.turva) + '" x2="' + X(S.zMax) + '" y2="' + Y(S.turva) + '" class="kusim-turva"/>' +
     /* kartio + J: uran reunan ja reiän leikkauslinja – kaaren on mentävä tämän alle */
     (S.tyyppi === 'kartio' && S.Rk > 0 ? '<path d="M' + [S.zMin, S.R].map(z => X(z) + ' ' + Y(Math.sqrt(Math.max(0, S.seina(z) * S.seina(z) - S.a * S.a)))).join(' L') + '" class="kusim-reuna"/>' : '') +
     '<path id="kusimRata" d="" class="kusim-rata"/><path id="kusimRataPika" d="" class="kusim-pika"/>' +
     '<g id="kusimTera"><rect class="kk-runko-kok" id="kusimRunko"/><rect class="kk-tera" id="kusimHammas"/></g>' +
-    lbl(S.R, S.rTop - 0.1 * (S.rTop - S.rBot), 'R otsa', 'start') +
+    lbl(S.R, S.rTop - 0.1 * (S.rTop - S.rBot), 'R', 'start') +
     lbl(S.Z, tylsa + 0.04 * (S.rTop - S.rBot), 'Z', 'middle') +
     (S.Rk > 0 && isFinite(S.J) ? lbl(S.J, tylsa + 0.04 * (S.rTop - S.rBot), 'J', 'middle') : '') +
-    lbl(S.zMax - 0.5, S.seina(S.R) + 0.03 * (S.rTop - S.rBot), 'reikä', 'end') +
     '<line x1="' + X(S.Z) + '" y1="' + Y(S.rTop) + '" x2="' + X(S.Z) + '" y2="' + Y(tylsa) + '" class="kk-apu"/>' +
     '</svg>';
   const kaikki = S.aikaS;
