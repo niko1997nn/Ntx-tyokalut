@@ -2035,6 +2035,13 @@
   .ku-ohjekuva .vain { display: none; }
   .ku-ohjekuva.muoto .perus { display: none; }
   .ku-ohjekuva .vain.kor { display: inline; }
+  @keyframes kkPiirto { 0% { stroke-dashoffset: 260; } 45%, 100% { stroke-dashoffset: 0; } }
+  @keyframes kkNakyy { 0%, 25% { opacity: 0; } 45%, 100% { opacity: 1; } }
+  @keyframes kkSyke { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  .ku-ohjekuva .kor .kk-mitta, .ku-ohjekuva .kor .kk-mitta-ohut { stroke-dasharray: 260; animation: kkPiirto 2.4s ease-out infinite; }
+  .ku-ohjekuva .kor .kk-teksti { animation: kkNakyy 2.4s ease-out infinite; }
+  .ku-ohjekuva .kor .kk-tera, .ku-ohjekuva .kor .kk-haamu, .ku-ohjekuva .kor .kk-askel, .ku-ohjekuva .kor .kk-nuolenpaa { animation: kkSyke 1.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .ku-ohjekuva .kor * { animation: none !important; } }
   .ku-ohjekuva .kor .kk-viiste { stroke: var(--orange); stroke-width: 2.4; }
   .ku-ohjekuva .kor .kk-tera, .ku-ohjekuva .kor .kk-runko { stroke: var(--orange); }
   .ku-ohjekuva .kor .kk-ura { stroke: var(--orange); }
@@ -2051,6 +2058,10 @@
   .sync-ohje p { margin: 0; font-size: 12.5px; }
   /* ═══ KIILAURAN SIMULAATIO ═══ */
   .kusim { padding: 10px; }
+  .kusim-pieni .kusim-svg { max-height: 30vh; }
+  .kusim-pieni .kusim-kuva { cursor: pointer; }
+  .kusim-pieni .kusim-tila { font-size: 12px; margin: 8px 2px 0; }
+  .kusim-vihje { font-family: var(--sans, inherit); font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--text-dim); margin-left: 6px; }
   .kusim-kuva { border-radius: 10px; overflow: hidden; background: var(--bg); }
   .kusim-svg { display: block; width: 100%; height: auto; max-height: 62vh; }
   .kusim-poisto { fill: var(--bg); }
@@ -2419,7 +2430,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.88</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2556,7 +2567,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.88</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2680,7 +2691,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.88</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2713,13 +2724,12 @@
     <main>
       <div class="filter-row ty-osiot" id="kuOsiot">
         <button type="button" class="filter-chip" data-kuosio="kutsu">Kutsu</button>
-        <button type="button" class="filter-chip" data-kuosio="simulaatio">Simulaatio</button>
         <button type="button" class="filter-chip" data-kuosio="ohjeet">Ohjeet</button>
         <button type="button" class="filter-chip" data-kuosio="halytykset">Hälytykset</button>
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.88</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2755,7 +2765,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.88</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2881,7 +2891,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.88</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2921,7 +2931,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.88</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2939,7 +2949,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.88</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3102,7 +3112,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.88</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3136,7 +3146,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.88</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3168,7 +3178,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.88</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3236,7 +3246,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.88</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3279,7 +3289,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.88</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3299,7 +3309,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.87</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.88</footer>
   </div>
 
 </div>
@@ -11107,9 +11117,9 @@ function kuSimRakenna(v, o) {
     aikaS: A.aikaS, kesto: vedot.reduce((s, x) => s + x.kesto, 0), nVedot: A.vedot, nV: A.V, yAsemat: A.yAsemat, M: A.M, viistevedot: A.viistevedot, tyyppi: o.tyyppi };
 }
 
-function kuSimHTML() {
-  const v = kuSyotteet(), o = kuLaske(v);
-  if (!o.ok) return '<p class="ku-ohje-intro">Täytä ensin Kutsu-välilehden kentät, niin simulaatio näyttää vedot.</p>';
+function kuSimHTML(pieni, v, o) {
+  v = v || kuSyotteet(); o = o || kuLaske(v);
+  if (!o.ok) return '';
   const S = KUSIM = kuSimRakenna(v, o);
   const W = 640, s = W / (S.zMax - S.zMin), H = Math.round((S.rTop - S.rBot) * s);
   const X = z => ((z - S.zMin) * s).toFixed(1), Y = r => ((S.rTop - r) * s).toFixed(1);
@@ -11144,6 +11154,9 @@ function kuSimHTML() {
   const tauko = Math.max(0.15, 0.6 - S.vedot.length * 0.01);
   const suositus = [1, 2, 5, 10, 20, 50, 100].find(x => S.kesto / x <= 25) || 100;
   KUSIM.nopeus = suositus; KUSIM.tauko = tauko;
+  if (pieni) return '<div class="section-label">Esikatselu <span class="kusim-vihje">napauta = toista</span></div>' +
+    '<div class="result-card kusim kusim-pieni"><div class="kusim-kuva" id="kusimKuva" role="button" tabindex="-1" aria-label="Toista vedot">' + svg + '</div>' +
+    '<div class="kusim-tila" id="kusimTila"></div></div>';
   return '<div class="result-card kusim"><div class="kusim-kuva">' + svg + '</div>' +
     '<div class="kusim-tila" id="kusimTila"></div>' +
     '<input type="range" id="kusimLiuku" min="0" max="1000" value="0" aria-label="Simulaation kohta">' +
@@ -11196,6 +11209,8 @@ function kuSimPiirra(t) {
   document.getElementById('kusimTila').innerHTML = 'Veto <b>' + vV + '/' + n + '</b>' + (vi >= S.nVedot ? ' viimeistely' : '') +
     ' · syvyys <b>' + String(Math.round((ve.r - S.b1) * 1000) / 1000).replace('.', ',') + '</b> / ' + String(Math.round((S.rb - S.b1) * 1000) / 1000).replace('.', ',') + ' mm · ' +
     sg.tyyppi + ' · <b>' + kuSimAika(t) + '</b> / ' + kuSimAika(S.kesto);
+  if (S.pieni && !S.kay && t >= S.kesto) document.getElementById('kusimTila').innerHTML = '<b>' + S.nVedot + ' + ' + S.nV + '</b> vetoa · syvyys <b>' +
+    String(Math.round((S.rb - S.b1) * 1000) / 1000).replace('.', ',') + '</b> mm · kesto <b>~' + kuSimAika(S.aikaS) + '</b>';
   const liuku = document.getElementById('kusimLiuku');
   if (liuku && document.activeElement !== liuku) liuku.value = String(Math.round(t / S.kesto * 1000));
 }
@@ -11210,10 +11225,20 @@ function kuSimToista(paalle) {
     if (!S.kay || KUSIM !== S || !document.getElementById('kusimTera')) return;
     const dt = Math.min(0.1, (nyt - edel) / 1000); edel = nyt;
     kuSimPiirra((S.t || 0) + dt * S.nopeus);
-    if (S.t >= S.kesto) { kuSimToista(false); return; }
+    if (S.t >= S.kesto) { kuSimToista(false); kuSimPiirra(S.kesto); return; }
     requestAnimationFrame(askel);
   };
   requestAnimationFrame(askel);
+}
+/* esikatselu: valmis ura heti näkyviin, napautus ajaa kaikki vedot noin 4 sekunnissa */
+function kuSimEsiAlusta() {
+  const S = KUSIM, kuva = document.getElementById('kusimKuva');
+  if (!S || !kuva) return;
+  S.pieni = true; kuSimPiirra(S.kesto);
+  kuva.addEventListener('click', () => {
+    if (S.kay) { kuSimToista(false); return; }
+    S.nopeus = S.kesto / 4; S.t = 0; kuSimToista(true);
+  });
 }
 function kuSimAlusta() {
   if (!KUSIM || !document.getElementById('kusimTera')) return;
@@ -11312,7 +11337,7 @@ function renderKiilaura() {
     return;
   }
   if (KU.osio === 'halytykset') { juuri.innerHTML = kuHalytysHTML(); return; }
-  if (KU.osio === 'simulaatio') { if (KUSIM) KUSIM.kay = false; juuri.innerHTML = kuSimHTML(); kuSimAlusta(); return; }
+  if (KU.osio === 'simulaatio') KU.osio = 'kutsu';
   if (KUSIM) { KUSIM.kay = false; KUSIM = null; }
   const lisaAuki = ['V', 'M', 'H', 'R', 'K', 'S', 'B', 'J'].some(k => String(KU.v[k] || '').trim()) || KU.tKutsu === 'kylla';
   let h = '';
@@ -11404,7 +11429,7 @@ function kuPaivita() {
   if (kaEl) kaEl.innerHTML = (o.ok && o.arvot.Rk > 0) ? 'Kaaren säde <b>R' + kuMm(o.arvot.Rk) + '</b>' : '';
   const tEl = document.getElementById('kuTulos');
   if (!tEl) return;
-  if (!o.ok) { tEl.innerHTML = ''; return; }
+  if (!o.ok) { tEl.innerHTML = ''; if (KUSIM) { KUSIM.kay = false; KUSIM = null; } return; }
   const A = o.arvot;
   const pala = (nimi, arvo) => '<div class="ku-pala"><span>' + nimi + '</span><b>' + arvo + '</b></div>';
   const rivi = (nimi, arvo, lisa) => '<div class="ku-rivi"><span>' + nimi + '</span><b>' + arvo + '</b>' + (lisa ? '<em>' + lisa + '</em>' : '') + '</div>';
@@ -11423,7 +11448,10 @@ function kuPaivita() {
   if (A.Rk > 0) h += rivi('Kaaren säde', 'R' + kuMm(A.Rk), '');
   if (isFinite(A.H)) h += rivi('Rungon H', kuMm(A.H, 2), 'L − D/2');
   h += '</div></details>';
+  if (KUSIM) KUSIM.kay = false;
+  h += kuSimHTML(true, v, o);
   tEl.innerHTML = h;
+  kuSimEsiAlusta();
 }
 
 function kuHalytysHTML() {
