@@ -2049,6 +2049,27 @@
   .sync-ohje ol { margin: 8px 0 6px; padding-left: 20px; line-height: 1.6; }
   .sync-ohje b { color: var(--text); }
   .sync-ohje p { margin: 0; font-size: 12.5px; }
+  /* ═══ KIILAURAN SIMULAATIO ═══ */
+  .kusim { padding: 10px; }
+  .kusim-kuva { border-radius: 10px; overflow: hidden; background: var(--bg); }
+  .kusim-svg { display: block; width: 100%; height: auto; max-height: 62vh; }
+  .kusim-poisto { fill: var(--bg); }
+  .kusim-valmis { fill: none; stroke: var(--text); stroke-width: 1; stroke-dasharray: 4 3; opacity: .55; }
+  .kusim-turva { stroke: var(--text-dim); stroke-width: .7; stroke-dasharray: 2 4; opacity: .5; }
+  .kusim-rata { fill: none; stroke: var(--accent); stroke-width: 1.6; }
+  .kusim-pika { fill: none; stroke: var(--red); stroke-width: 1; stroke-dasharray: 4 3; opacity: .8; }
+  .kusim-tila { font-size: 13px; margin: 10px 2px 4px; color: var(--text-dim); font-variant-numeric: tabular-nums; }
+  .kusim-tila b { color: var(--text); font-family: var(--mono); }
+  #kusimLiuku { width: 100%; margin: 4px 0 8px; accent-color: var(--accent); }
+  .kusim-napit { display: flex; gap: 8px; align-items: center; }
+  .kusim-napit .seg-btn { flex: 1; }
+  .kusim-napit select { width: 104px; }
+  .kusim-info { font-size: 12.5px; color: var(--text-dim); margin-top: 10px; }
+  .kusim-selite { font-size: 11.5px; color: var(--text-dim); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+  .kusim-selite span { display: inline-block; width: 16px; height: 0; border-top: 2px solid var(--accent); margin-left: 6px; }
+  .kusim-selite .kusim-s1 { margin-left: 0; }
+  .kusim-selite .kusim-s2 { border-top: 2px dashed var(--red); }
+  .kusim-selite .kusim-s3 { border-top: 1.5px dashed var(--text); opacity: .6; }
   /* ═══ KÄRKI ═══ */
   .ka-kutsu-otsikko { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin: 2px 0 3px; }
   .ka-kutsu-otsikko ~ .ka-kutsu-otsikko { margin-top: 10px; }
@@ -2398,7 +2419,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.87</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2535,7 +2556,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.87</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2659,7 +2680,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.87</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2692,12 +2713,13 @@
     <main>
       <div class="filter-row ty-osiot" id="kuOsiot">
         <button type="button" class="filter-chip" data-kuosio="kutsu">Kutsu</button>
+        <button type="button" class="filter-chip" data-kuosio="simulaatio">Simulaatio</button>
         <button type="button" class="filter-chip" data-kuosio="ohjeet">Ohjeet</button>
         <button type="button" class="filter-chip" data-kuosio="halytykset">Hälytykset</button>
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.87</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2733,7 +2755,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.87</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2859,7 +2881,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.87</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2899,7 +2921,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.87</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2917,7 +2939,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.87</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3080,7 +3102,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.87</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3114,7 +3136,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.87</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3146,7 +3168,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.87</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3214,7 +3236,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.87</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3257,7 +3279,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.87</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3277,7 +3299,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.86</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.87</footer>
   </div>
 
 </div>
@@ -11025,6 +11047,183 @@ KU.aktiivi = '';
 function kuTallenna() { try { localStorage.setItem(K_KIILAURA, JSON.stringify(KU)); } catch (e) {} }
 
 /* uratyypin mukaan vain asiaan kuuluvat kirjaimet laskentaan ja kutsuun */
+/* ---------- KIILAURA: SIMULAATIO sivulta (pituusleikkaus uran keskeltä), mittakaavassa ----------
+   Liikkeet kuten O8990 v2.5: G00 X syvyyteen lähtötasolla R+K · G01 (Z / vino / kartio) · [G03 kaari J] ·
+   G00 X turvatasolle · G00 Z lähtötasolle. Ajat samalla kiihtyvyysmallilla kuin kuLaske. */
+let KUSIM = null;
+function kuSimRakenna(v, o) {
+  const A = o.arvot, kk = A.k, R = isFinite(kuLuku(v.R)) ? kuLuku(v.R) : 0, K = isFinite(kuLuku(v.K)) ? kuLuku(v.K) : 10;
+  const F = kuLuku(v.F), Z = A.Z, b1 = A.b1, rb = A.rb, turva = b1 - 0.25, Rk = A.Rk || 0;
+  const pika = (kuLuku(v.pika) > 0 ? kuLuku(v.pika) : 50000) / 60, kiiht = (kuLuku(v.kiiht) > 0 ? kuLuku(v.kiiht) : 2) * 1000;
+  const liike = (d, vmax) => { d = Math.abs(d); if (!(d > 0)) return 0; const vv = Math.min(vmax, pika); return d >= vv * vv / kiiht ? d / vv + vv / kiiht : 2 * Math.sqrt(d / kiiht); };
+  const cFace = kk < 0 ? A.c - kk * (R - Z) : A.c;                       /* reiän säde otsalla */
+  const seina = z => kk < 0 ? cFace + kk * (R - z) : cFace;             /* reiän pinta uran keskellä */
+  const ca = kk < 0 ? 1 / Math.sqrt(1 + kk * kk) : 1, sa = kk < 0 ? -kk * ca : 0;
+  const vedot = [];
+  let pos = [R + K, turva];
+  const n = A.vedot + A.V;
+  for (let i = 1; i <= n; i++) {
+    const r = b1 + Math.min(i, A.vedot) * A.q;
+    const seg = [];
+    const lisaa = (tyyppi, pts, vmax) => {
+      let L = 0; for (let j = 1; j < pts.length; j++) L += Math.hypot(pts[j][0] - pts[j - 1][0], pts[j][1] - pts[j - 1][1]);
+      seg.push({ tyyppi, pts, kesto: liike(L, vmax) + 0.03 });
+      pos = pts[pts.length - 1];
+    };
+    const leikkaus = [];
+    if (kk > 0) {                                                       /* vinoura */
+      const s0 = [R + K, r + kk * K], s1 = [R - (r - b1) / kk, b1];
+      lisaa('G00', [pos, s0], pika); lisaa('G01', [s0, s1], F / 60); leikkaus.push(s0, s1);
+    } else {
+      const s0 = kk < 0 ? [R + K, r - kk * (R - Z + K)] : [R + K, r], s1 = [Z, r];
+      lisaa('G00', [pos, s0], pika);
+      const kaari = [s0, s1];
+      if (Rk > 0) {                                                     /* G03 kaari: keskipiste vedon päästä keskiötä kohti */
+        const h = r - b1, zc = Z + Rk * sa, rc = r - Rk * ca;
+        const zEnd = Z + Rk * sa - Math.sqrt(Math.max(0, Rk * Rk - Math.pow(Rk * ca - h, 2)));
+        const a0 = Math.atan2(r - rc, Z - zc), a1 = Math.atan2(b1 - rc, zEnd - zc);
+        let da = a1 - a0; if (da < 0) da += 2 * Math.PI; if (da > Math.PI) da -= 2 * Math.PI;
+        for (let j = 1; j <= 16; j++) { const t = a0 + da * j / 16; kaari.push([zc + Rk * Math.cos(t), rc + Rk * Math.sin(t)]); }
+      }
+      lisaa('G01', kaari, F / 60); leikkaus.push(...kaari);
+    }
+    lisaa('G00', [pos, [pos[0], turva]], pika);
+    lisaa('G00', [pos, [R + K, turva]], pika);
+    vedot.push({ r, seg, leikkaus, kesto: seg.reduce((s, x) => s + x.kesto, 0) });
+  }
+  /* näkymän rajat (mm) */
+  const tz = Math.min(3, A.T * 0.4);                                    /* terän paksuus sivulta (suuntaa antava) */
+  const runko = !o.runkoPuuttuu;
+  const Dr = runko ? kuLuku(v.Dr) : Math.min(16, Math.max(4, (turva - 2) * 1.2));
+  const Hr = runko ? A.H : 2 + Dr / 2;
+  let zMin = Math.min(Z, ...vedot.map(x => Math.min(...x.leikkaus.map(p => p[0])))) - 3;
+  const zMax = R + K + Math.max(6, tz + 3);
+  const rTop = Math.max(rb, ...vedot.map(x => x.leikkaus[0][1])) + Math.max(1.5, (rb - cFace) * 0.5);
+  /* kuva rajataan uraan: rungosta näkyy yläosa, jotta ura ei huku isoon runkoon */
+  const hammas = Hr - Dr / 2;
+  let rBot = Math.min(seina(zMin), turva - hammas) - Math.max(2, 0.7 * (rTop - turva));
+  if ((rTop - rBot) > (zMax - zMin) * 0.6) rBot = rTop - (zMax - zMin) * 0.6;
+  return { R, K, Z, b1, rb, turva, seina, cFace, vedot, tz, Dr, Hr, runko, zMin, zMax, rTop, rBot, kk, Rk, J: kuLuku(v.J),
+    aikaS: A.aikaS, kesto: vedot.reduce((s, x) => s + x.kesto, 0), nVedot: A.vedot, nV: A.V, yAsemat: A.yAsemat, M: A.M, viistevedot: A.viistevedot, tyyppi: o.tyyppi };
+}
+
+function kuSimHTML() {
+  const v = kuSyotteet(), o = kuLaske(v);
+  if (!o.ok) return '<p class="ku-ohje-intro">Täytä ensin Kutsu-välilehden kentät, niin simulaatio näyttää vedot.</p>';
+  const S = KUSIM = kuSimRakenna(v, o);
+  const W = 640, s = W / (S.zMax - S.zMin), H = Math.round((S.rTop - S.rBot) * s);
+  const X = z => ((z - S.zMin) * s).toFixed(1), Y = r => ((S.rTop - r) * s).toFixed(1);
+  S.X = X; S.Y = Y; S.s = s;
+  const polku = pts => 'M' + pts.map(p => X(p[0]) + ' ' + Y(p[1])).join(' L');
+  /* kappale: materiaali reiän pinnasta ylös, otsaan R asti */
+  let mat = 'M' + X(S.zMin) + ' ' + Y(S.rTop) + ' L' + X(S.R) + ' ' + Y(S.rTop) + ' L' + X(S.R) + ' ' + Y(S.seina(S.R)) + ' L' + X(S.zMin) + ' ' + Y(S.seina(S.zMin)) + 'Z';
+  const poisto = S.vedot.map((ve, i) => {
+    const p = ve.leikkaus, a = p[0], b = p[p.length - 1];
+    return '<path class="kusim-poisto" data-i="' + i + '" d="' + polku(p) + ' L' + X(b[0]) + ' ' + Y(S.turva - 1) + ' L' + X(a[0]) + ' ' + Y(S.turva - 1) + 'Z" style="display:none"/>';
+  }).join('');
+  const viim = S.vedot[S.vedot.length - 1].leikkaus;
+  const lbl = (z, r, t, anc) => '<text x="' + X(z) + '" y="' + Y(r) + '" class="kk-pieni" text-anchor="' + (anc || 'middle') + '">' + t + '</text>';
+  const tylsa = S.rBot;
+  let svg = '<svg class="kusim-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Kiilauran vedot sivulta">' + KK_DEFS +
+    '<rect x="0" y="0" width="' + W + '" height="' + H + '" class="kk-ilma"/>' +
+    '<path d="' + mat + '" class="kk-mat"/>' + poisto + '<path id="kusimNyt" class="kusim-poisto" d=""/>' +
+    '<clipPath id="kusimKpl"><rect x="0" y="0" width="' + X(S.R) + '" height="' + H + '"/></clipPath>' +
+    '<path d="' + polku(viim) + '" class="kusim-valmis" clip-path="url(#kusimKpl)"/>' +
+    '<line x1="' + X(S.R) + '" y1="' + Y(S.rTop) + '" x2="' + X(S.R) + '" y2="' + Y(S.seina(S.R)) + '" class="kk-otsa"/>' +
+    '<path d="M' + X(S.zMin) + ' ' + Y(S.seina(S.zMin)) + ' L' + X(S.R) + ' ' + Y(S.seina(S.R)) + '" class="kk-viiva"/>' +
+    '<line x1="' + X(S.zMin) + '" y1="' + Y(S.turva) + '" x2="' + X(S.zMax) + '" y2="' + Y(S.turva) + '" class="kusim-turva"/>' +
+    '<path id="kusimRata" d="" class="kusim-rata"/><path id="kusimRataPika" d="" class="kusim-pika"/>' +
+    '<g id="kusimTera"><rect class="kk-runko-kok" id="kusimRunko"/><rect class="kk-tera" id="kusimHammas"/></g>' +
+    lbl(S.R, S.rTop - 0.1 * (S.rTop - S.rBot), 'R otsa', 'start') +
+    lbl(S.Z, tylsa + 0.04 * (S.rTop - S.rBot), 'Z', 'middle') +
+    (S.Rk > 0 && isFinite(S.J) ? lbl(S.J, tylsa + 0.04 * (S.rTop - S.rBot), 'J', 'middle') : '') +
+    lbl(S.zMax - 0.5, S.seina(S.R) + 0.03 * (S.rTop - S.rBot), 'reikä', 'end') +
+    '<line x1="' + X(S.Z) + '" y1="' + Y(S.rTop) + '" x2="' + X(S.Z) + '" y2="' + Y(tylsa) + '" class="kk-apu"/>' +
+    '</svg>';
+  const kaikki = S.aikaS;
+  const tauko = Math.max(0.15, 0.6 - S.vedot.length * 0.01);
+  const suositus = [1, 2, 5, 10, 20, 50, 100].find(x => S.kesto / x <= 25) || 100;
+  KUSIM.nopeus = suositus; KUSIM.tauko = tauko;
+  return '<div class="result-card kusim"><div class="kusim-kuva">' + svg + '</div>' +
+    '<div class="kusim-tila" id="kusimTila"></div>' +
+    '<input type="range" id="kusimLiuku" min="0" max="1000" value="0" aria-label="Simulaation kohta">' +
+    '<div class="kusim-napit"><button type="button" class="seg-btn active" id="kusimToista">▶ Toista</button>' +
+    '<select id="kusimNopeus" aria-label="Nopeus">' + [1, 2, 5, 10, 20, 50, 100].map(x => '<option value="' + x + '"' + (x === suositus ? ' selected' : '') + '>' + x + '×</option>').join('') + '</select></div>' +
+    '<div class="kusim-info">' + S.nVedot + ' vetoa + ' + S.nV + ' viimeistelyä' +
+    (S.yAsemat > 1 ? ' · jokainen syvyys ' + S.yAsemat + ' Y-asemassa' : '') + (S.M > 1 ? ' · ' + S.M + ' uraa' : '') +
+    (S.viistevedot ? ' · + ' + S.viistevedot + ' viistevetoa (eivät näy sivukuvassa)' : '') +
+    ' · koko työ ' + kuSimAika(kaikki) + '</div>' +
+    '<div class="kusim-selite"><span class="kusim-s1"></span>työliike <span class="kusim-s2"></span>pikaliike <span class="kusim-s3"></span>valmis ura · terän muoto suuntaa antava' + (S.runko ? '' : ', runko arvio') + '</div></div>';
+}
+function kuSimAika(t) { t = Math.round(t); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); }
+
+/* aika t (s, simulaation omaa aikaa) → piirto */
+function kuSimPiirra(t) {
+  const S = KUSIM; if (!S || !document.getElementById('kusimTera')) return;
+  t = Math.max(0, Math.min(S.kesto, t)); S.t = t;
+  let acc = 0, vi = 0;
+  while (vi < S.vedot.length - 1 && acc + S.vedot[vi].kesto <= t) { acc += S.vedot[vi].kesto; vi++; }
+  const ve = S.vedot[vi]; let tt = t - acc, si = 0;
+  while (si < ve.seg.length - 1 && tt > ve.seg[si].kesto) { tt -= ve.seg[si].kesto; si++; }
+  const sg = ve.seg[si], u = sg.kesto > 0 ? Math.min(1, tt / sg.kesto) : 1;
+  /* piste polylinjalla osuudella u */
+  const pts = sg.pts; let L = 0; const pit = [0];
+  for (let j = 1; j < pts.length; j++) { L += Math.hypot(pts[j][0] - pts[j - 1][0], pts[j][1] - pts[j - 1][1]); pit.push(L); }
+  let j = 1; while (j < pts.length - 1 && pit[j] < u * L) j++;
+  const w = pit[j] - pit[j - 1] > 0 ? (u * L - pit[j - 1]) / (pit[j] - pit[j - 1]) : 1;
+  const p = [pts[j - 1][0] + (pts[j][0] - pts[j - 1][0]) * w, pts[j - 1][1] + (pts[j][1] - pts[j - 1][1]) * w];
+  const X = S.X, Y = S.Y, s = S.s;
+  /* terä: hammas reunasta runkoon, runko oikealle */
+  const hamYla = p[1], hamAla = p[1] - (S.Hr - S.Dr / 2), runYla = hamAla, runAla = hamAla - S.Dr;
+  const h = document.getElementById('kusimHammas'), rk = document.getElementById('kusimRunko');
+  h.setAttribute('x', X(p[0])); h.setAttribute('y', Y(hamYla)); h.setAttribute('width', (S.tz * s).toFixed(1)); h.setAttribute('height', ((hamYla - hamAla) * s).toFixed(1));
+  rk.setAttribute('x', X(p[0])); rk.setAttribute('y', Y(runYla)); rk.setAttribute('width', ((S.zMax + 50 - p[0]) * s).toFixed(1)); rk.setAttribute('height', (S.Dr * s).toFixed(1));
+  /* poistettu materiaali: valmiit vedot + nykyinen osittain */
+  document.querySelectorAll('#kuSisalto .kusim-poisto[data-i]').forEach(e => { e.style.display = Number(e.getAttribute('data-i')) < vi ? '' : 'none'; });
+  const nyt = document.getElementById('kusimNyt');
+  if (sg.tyyppi === 'G01' || si > 1) {
+    const lp = ve.leikkaus; let tehty;
+    if (si > 1) tehty = lp; else { tehty = lp.slice(0, Math.max(1, j)); tehty = tehty.concat([p]); }
+    const a = tehty[0], b = tehty[tehty.length - 1];
+    nyt.setAttribute('d', 'M' + tehty.map(q => X(q[0]) + ' ' + Y(q[1])).join(' L') + ' L' + X(b[0]) + ' ' + Y(S.turva - 1) + ' L' + X(a[0]) + ' ' + Y(S.turva - 1) + 'Z');
+  } else nyt.setAttribute('d', '');
+  /* nykyisen vedon rata */
+  const rata = [], pikat = [];
+  ve.seg.forEach(x => (x.tyyppi === 'G00' ? pikat : rata).push('M' + x.pts.map(q => X(q[0]) + ' ' + Y(q[1])).join(' L')));
+  document.getElementById('kusimRata').setAttribute('d', rata.join(' '));
+  document.getElementById('kusimRataPika').setAttribute('d', pikat.join(' '));
+  const n = S.vedot.length, vV = vi + 1;
+  document.getElementById('kusimTila').innerHTML = 'Veto <b>' + vV + '/' + n + '</b>' + (vi >= S.nVedot ? ' viimeistely' : '') +
+    ' · syvyys <b>' + String(Math.round((ve.r - S.b1) * 1000) / 1000).replace('.', ',') + '</b> / ' + String(Math.round((S.rb - S.b1) * 1000) / 1000).replace('.', ',') + ' mm · ' +
+    sg.tyyppi + ' · <b>' + kuSimAika(t) + '</b> / ' + kuSimAika(S.kesto);
+  const liuku = document.getElementById('kusimLiuku');
+  if (liuku && document.activeElement !== liuku) liuku.value = String(Math.round(t / S.kesto * 1000));
+}
+function kuSimToista(paalle) {
+  const S = KUSIM; if (!S) return;
+  const nappi = document.getElementById('kusimToista');
+  if (!paalle) { S.kay = false; if (nappi) nappi.textContent = '▶ Toista'; return; }
+  if (S.t >= S.kesto) S.t = 0;
+  S.kay = true; if (nappi) nappi.textContent = '❚❚ Tauko';
+  let edel = performance.now();
+  const askel = nyt => {
+    if (!S.kay || KUSIM !== S || !document.getElementById('kusimTera')) return;
+    const dt = Math.min(0.1, (nyt - edel) / 1000); edel = nyt;
+    kuSimPiirra((S.t || 0) + dt * S.nopeus);
+    if (S.t >= S.kesto) { kuSimToista(false); return; }
+    requestAnimationFrame(askel);
+  };
+  requestAnimationFrame(askel);
+}
+function kuSimAlusta() {
+  if (!KUSIM || !document.getElementById('kusimTera')) return;
+  KUSIM.t = 0; kuSimPiirra(0);
+  const S = KUSIM;
+  document.getElementById('kusimToista').addEventListener('click', () => kuSimToista(!S.kay));
+  document.getElementById('kusimNopeus').addEventListener('change', e => { S.nopeus = Number(e.target.value) || 1; });
+  document.getElementById('kusimLiuku').addEventListener('input', e => { kuSimPiirra(Number(e.target.value) / 1000 * S.kesto); });
+}
+
 function kuSyotteet() {
   const v = Object.assign({}, KU.v);
   if (KU.tyyppi !== 'vino') { v.E = ''; v.W = ''; }
@@ -11113,6 +11312,8 @@ function renderKiilaura() {
     return;
   }
   if (KU.osio === 'halytykset') { juuri.innerHTML = kuHalytysHTML(); return; }
+  if (KU.osio === 'simulaatio') { if (KUSIM) KUSIM.kay = false; juuri.innerHTML = kuSimHTML(); kuSimAlusta(); return; }
+  if (KUSIM) { KUSIM.kay = false; KUSIM = null; }
   const lisaAuki = ['V', 'M', 'H', 'R', 'K', 'S', 'B', 'J'].some(k => String(KU.v[k] || '').trim()) || KU.tKutsu === 'kylla';
   let h = '';
   h += '<div class="tulos-yla"><div class="result-card ku-yla" id="kuYla"></div><div class="ku-ohjekuva-paneeli" id="kuOhjeKuva" hidden></div></div>';
