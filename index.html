@@ -2048,7 +2048,7 @@
   .ku-ohjekuva .kor .kk-tera, .ku-ohjekuva .kor .kk-runko { stroke: var(--orange); }
   .ku-ohjekuva .kor .kk-ura { stroke: var(--orange); }
   @media (min-width: 900px) and (pointer: fine) {
-    #viewKiilaura .tulos-yla, #viewKarki .tulos-yla { position: sticky; top: calc(var(--tabbar-h, 52px) + 62px); z-index: 15; background: var(--bg); padding-bottom: 8px; }
+    #viewKiilaura .tulos-yla, #viewKarki .tulos-yla, #viewSyva .tulos-yla { position: sticky; top: calc(var(--tabbar-h, 52px) + 62px); z-index: 15; background: var(--bg); padding-bottom: 8px; }
     .ku-ohjekuva { max-height: 200px; }
   }
   .sync-ohje { margin: -2px 0 12px; font-size: 13.5px; color: var(--text-dim); }
@@ -2088,6 +2088,7 @@
   .uusi-versio { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--tabbar-h, 64px) + 12px + env(safe-area-inset-bottom)); z-index: 60;
     border: none; border-radius: 999px; padding: 9px 16px; font: 500 13.5px var(--sans, inherit); color: var(--bg); background: var(--accent); box-shadow: 0 4px 16px rgba(0,0,0,.35); cursor: pointer; white-space: nowrap; }
   .uusi-versio b { font-weight: 700; }
+  .sy-malli { font: 12px/1.5 var(--mono); background: var(--panel-2); border-radius: 8px; padding: 10px 12px; overflow-x: auto; margin: 6px 0; }
   /* ═══ KÄRKI ═══ */
   .ka-kutsu-otsikko { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin: 2px 0 3px; }
   .ka-kutsu-otsikko ~ .ka-kutsu-otsikko { margin-top: 10px; }
@@ -2388,6 +2389,7 @@
       <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2437,7 +2439,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.05</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2514,6 +2516,7 @@
       <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2574,7 +2577,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.05</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2632,6 +2635,7 @@
       <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2698,7 +2702,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.05</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2722,6 +2726,7 @@
       <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn active" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2736,7 +2741,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.05</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2758,6 +2763,7 @@
       <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn active" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2772,7 +2778,44 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.05</footer>
+  </div>
+
+  <div class="view" id="viewSyva">
+    <header>
+      <div class="header-left">
+        <div class="logo-mark machine-abbr">NTX</div>
+        <div>
+          <div class="title">Syväporaus</div>
+          <div class="subtitle">O8960 v2.0 · G66-kutsu ja ohjeet</div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabbar" aria-label="Päävalikko">
+      <button class="tab-btn" data-tool="viewToolList"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><span>Työkalut</span></button>
+      <button class="tab-btn" data-tool="viewJawCalc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><span>Leuka</span></button>
+      <button class="tab-btn" data-tool="viewSP2Calc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="4"/></svg><span>SP2</span></button>
+      <button class="tab-btn" data-tool="viewTyosto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.3 19a9 9 0 1 1 17.4 0"/><path d="M12 14l4.5-4.5"/><circle cx="12" cy="14" r="1.5"/></svg><span>Työstö</span></button>
+      <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
+      <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
+      <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn active" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
+      <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
+      <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
+    </nav>
+
+    <div class="machine-bar"></div>
+
+    <main>
+      <div class="filter-row ty-osiot" id="syOsiot">
+        <button type="button" class="filter-chip" data-syosio="kutsu">Kutsu</button>
+        <button type="button" class="filter-chip" data-syosio="ohjeet">Ohjeet</button>
+        <button type="button" class="filter-chip" data-syosio="halytykset">Hälytykset</button>
+      </div>
+      <div id="sySisalto"></div>
+    </main>
+    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.05</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2798,6 +2841,7 @@
       <button class="tab-btn" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2898,7 +2942,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.05</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2925,6 +2969,7 @@
       <button class="tab-btn active" data-tool="viewKappaleet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span data-lyhyt="Kappale">Kappaleet</span></button>
       <button class="tab-btn" data-tool="viewKiilaura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4.3A8 8 0 1 0 14 4.3V2h-4z"/></svg><span>Kiilaura</span></button>
       <button class="tab-btn" data-tool="viewKarki"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12l8-5h5v10h-5z"/><path d="M15 9h7v6h-7"/></svg><span>Kärki</span></button>
+      <button class="tab-btn" data-tool="viewSyva"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H15"/><path d="M15 8v8H7l-5-4 5-4z"/><path d="M10 8l-2 8M13 8l-2 8"/></svg><span>Poraus</span></button>
       <button class="tab-btn" data-nav="tarkistus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span data-lyhyt="Tarkista">Tarkistus</span><span class="tab-badge"></span></button>
       <button class="tab-btn" data-nav="asetukset"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span data-lyhyt="Asetus">Asetukset</span></button>
     </nav>
@@ -2938,7 +2983,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.05</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2956,7 +3001,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.05</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3119,7 +3164,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.05</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3153,7 +3198,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.05</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3185,7 +3230,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.05</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3253,7 +3298,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.05</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3296,7 +3341,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.05</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3316,7 +3361,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.04</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.05</footer>
   </div>
 
 </div>
@@ -3469,7 +3514,7 @@ const K_PAIVA       = 'ntx_paivakopiot';      /* päivittäiset kopiot, 7 pv */
 const K_SYNC_VERSIO = 'ntx_sync_versio';      /* viimeksi tiedossa ollut palvelimen versio */
 const K_LAHETYS_PYYNTO = 'ntx_lahetys_pyynto';/* lähetä heti seuraavassa käynnistyksessä */
 let alustusKesken = true;   /* käynnistyksen migraatiot eivät ole käyttäjän muutoksia */
-const META_AVAIMET = ['ntx_kiilaura', 'ntx_karki', 'ntx_muokattu', 'ntx_sync', 'ntx_teema', 'ntx_kaavat', 'ntx_viimeksi', 'ntx_varmuuskopio_pvm',
+const META_AVAIMET = ['ntx_kiilaura', 'ntx_karki', 'ntx_syva', 'ntx_muokattu', 'ntx_sync', 'ntx_teema', 'ntx_kaavat', 'ntx_viimeksi', 'ntx_varmuuskopio_pvm',
                       'ntx_sync_haettu', 'ntx_nakyma', 'ntx_tyosto', 'ntx_kappale_auki',
                       K_POISTOT, K_TILANNE, K_PAIVA, K_SYNC_VERSIO, K_LAHETYS_PYYNTO];
 
@@ -3681,10 +3726,11 @@ const TAB_DEFS = [
   ['tyosto', 'viewTyosto',  'Työstö'],
   ['kappaleet', 'viewKappaleet', 'Kappaleet'],
   ['kiilaura', 'viewKiilaura', 'Kiilaura'],
-  ['karki',    'viewKarki',    'Kärki']
+  ['karki',    'viewKarki',    'Kärki'],
+  ['syva',     'viewSyva',     'Syväporaus']
 ];
 function tabNakyy(kone, avain) {
-  if (avain === 'karki' && kone && kone.id !== 'ntx3000' && !(kone.tabs && kone.tabs.karki === true)) return false;
+  if ((avain === 'karki' || avain === 'syva') && kone && kone.id !== 'ntx3000' && !(kone.tabs && kone.tabs[avain] === true)) return false;
   if (!kone || !kone.tabs) return true;
   return kone.tabs[avain] !== false;
 }
@@ -3917,7 +3963,7 @@ document.addEventListener('input', e => {
    ================================================================= */
 const VIEWS = ['viewToolList', 'viewJawCalc', 'viewJawSettings', 'viewSP2Calc',
                'viewSP2Settings', 'viewToolTypes', 'viewData', 'viewMachines',
-               'viewImport', 'viewQuality', 'viewTietopankki', 'viewTyosto', 'viewKappaleet', 'viewKappale', 'viewKiilaura', 'viewKarki'];
+               'viewImport', 'viewQuality', 'viewTietopankki', 'viewTyosto', 'viewKappaleet', 'viewKappale', 'viewKiilaura', 'viewKarki', 'viewSyva'];
 
 /* Näkymä, vieritys ja avatut kortit säilyvät sivun päivityksen yli */
 const K_NAKYMA = 'ntx_nakyma';
@@ -4000,6 +4046,7 @@ function showView(id, sailytaVieritys) {
   if (id === 'viewKappaleet' && typeof renderKappaleet === 'function' && typeof KAPPALEET !== 'undefined') renderKappaleet();
   if (id === 'viewKiilaura' && typeof renderKiilaura === 'function' && typeof KU !== 'undefined') renderKiilaura();
   if (id === 'viewKarki' && typeof renderKarki === 'function' && typeof KA !== 'undefined') renderKarki();
+  if (id === 'viewSyva' && typeof renderSyva === 'function' && typeof SY !== 'undefined') renderSyva();
   if (typeof kohdistaEkaKentta === 'function') kohdistaEkaKentta(id);
   if (typeof paivitaTabbarKorkeus === 'function') paivitaTabbarKorkeus();
   tallennaNakyma();
@@ -12407,7 +12454,7 @@ window.addEventListener('scroll', () => { const el = document.getElementById('ka
   const OHITA = /^(hidden|checkbox|radio|range|button|submit|reset|file|color|image)$/i;
   const kentta = el => el && (el.tagName === 'TEXTAREA' || (el.tagName === 'INPUT' && !OHITA.test(el.type)));
   const numKentta = el => el && el.tagName === 'INPUT' && (el.inputMode === 'decimal' || el.type === 'number');
-  const LASKURIT = ['viewJawCalc', 'viewSP2Calc', 'viewKiilaura', 'viewKarki'];
+  const LASKURIT = ['viewJawCalc', 'viewSP2Calc', 'viewKiilaura', 'viewKarki', 'viewSyva'];
   const kentat = nak => [...nak.querySelectorAll('input, textarea')].filter(el => kentta(el) && !el.disabled && !el.readOnly && el.offsetWidth > 0 && !el.closest('details:not([open])') && getComputedStyle(el).visibility !== 'hidden');
   const kohdista = k => { k.focus(); if (k.select) try { k.select(); } catch (er) {} };
   const laukaise = el => { el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); };
@@ -12453,7 +12500,7 @@ window.addEventListener('scroll', () => { const el = document.getElementById('ka
     /* Enter viimeisessä kentässä: kopioi kutsu */
     if (e.key === 'Enter' && i >= lista.length) {
       if (laskeKentta(a)) laukaise(a);
-      const kop = nak.id === 'viewKiilaura' ? nak.querySelector('.ku-kopioi') : nak.id === 'viewKarki' ? nak.querySelector('.ku-kopioi[data-kakopioi="0"]') : null;
+      const kop = nak.id === 'viewKiilaura' ? nak.querySelector('.ku-kopioi') : nak.id === 'viewKarki' ? nak.querySelector('.ku-kopioi[data-kakopioi="0"]') : nak.id === 'viewSyva' ? nak.querySelector('.ku-kopioi[data-sykopioi="1"]') : null;
       if (kop) { kop.click(); a.select && a.select(); return true; }
     }
     kohdista(lista[(i + lista.length) % lista.length]);
@@ -12521,6 +12568,255 @@ window.addEventListener('scroll', () => { const el = document.getElementById('ka
   document.addEventListener('visibilitychange', () => { if (!document.hidden) tarkista(); });
   setInterval(tarkista, 15 * 60 * 1000);
 })();
+/* =================================================================
+   SYVÄPORAUS – O8960 v2.0 (15.12.2026), jyrsinkara, pakka 1, Knoll-neste
+   G66-modaalikutsu, makron tarkistukset ennen liikettä, aika-arvio,
+   esikatselu Z-suunnassa mittakaavassa, ohjeet ja hälytykset
+   ================================================================= */
+const K_SYVA = 'ntx_syva';
+var SY = (function () {
+  const oletus = { osio: 'kutsu', v: {} };
+  try { const d = JSON.parse(localStorage.getItem(K_SYVA) || 'null'); if (d && typeof d === 'object') return Object.assign(oletus, d, { v: Object.assign({}, d.v || {}) }); } catch (e) {}
+  return oletus;
+})();
+SY.aktiivi = '';
+function syTallenna() { try { localStorage.setItem(K_SYVA, JSON.stringify(SY)); } catch (e) {} }
+
+const SY_HALYTYKSET = {
+  1: ['Z POHJA PUUTTUU', 'Z puuttuu kutsusta', 'Lisää Z'],
+  2: ['F SYOTTO PUUTTUU', 'F puuttuu', 'Lisää F'],
+  3: ['F OLTAVA YLI 0', 'F ≤ 0', 'Tarkista F'],
+  4: ['E OLTAVA YLI 0', 'E ≤ 0', 'Tarkista E'],
+  5: ['S OLTAVA YLI 0', 'S ≤ 0', 'Tarkista S'],
+  6: ['D OLTAVA YLI 0', 'D ≤ 0', 'Tarkista D'],
+  7: ['D EI SAA OLLA YLI S', 'Aloituskierrokset suuremmat kuin työkierrokset', 'Pienennä D:tä'],
+  8: ['H OLTAVA YLI 0', 'H ≤ 0', 'Tarkista H'],
+  9: ['Z OLTAVA ALLE R', 'Pohja alkureiän yläpuolella', 'Tarkista Z:n ja R:n etumerkit'],
+  10: ['I OLTAVA YLI R', 'Turva-asema ei alkureiän yläpuolella', 'Suurenna I:tä'],
+  11: ['NOSTO H YLITTAA R', 'Z + H on R:n yläpuolella', 'Pienennä H:ta'],
+  12: ['I OLTAVA YLI 0', 'Turva-asema ei otsan edessä', 'I:n on oltava positiivinen']
+};
+const SY_KIRJAIMET = ['Z', 'R', 'F', 'E', 'S', 'D', 'H', 'I'];
+const SY_ODOTUS = 2;   /* G04 P20000 = 2 s tällä koneella */
+
+function syLaske() {
+  const v = SY.v, n = k => kuLuku(v[k]), tyhja = k => !String(v[k] == null ? '' : v[k]).trim();
+  const o = { ok: false, halytys: 0, puuttuu: [] };
+  if (tyhja('Z')) o.puuttuu.push('Z');
+  if (tyhja('F')) o.puuttuu.push('F');
+  if (o.puuttuu.length) return o;
+  const Z = n('Z'), F = n('F');
+  const R = tyhja('R') ? 1 : n('R'), S = tyhja('S') ? 1000 : n('S'), D = tyhja('D') ? 200 : n('D');
+  const H = tyhja('H') ? 1 : n('H'), E = tyhja('E') ? F : n('E'), I = tyhja('I') ? 10 : n('I');
+  const hal = x => { o.halytys = x; return o; };
+  /* samassa järjestyksessä kuin makro */
+  if (!(F > 0)) return hal(3);
+  if (!(E > 0)) return hal(4);
+  if (!(S > 0)) return hal(5);
+  if (!(D > 0)) return hal(6);
+  if (D > S) return hal(7);
+  if (!(H > 0)) return hal(8);
+  if (Z >= R) return hal(9);
+  if (I <= R) return hal(10);
+  if (I <= 0) return hal(12);
+  const nosto = Z + H;
+  if (nosto > R) return hal(11);
+  /* ajat (min → s): syöttö mm/r × kierrokset = mm/min */
+  const t = (L, f, s) => Math.abs(L) / (f * s) * 60;
+  const vaiheet = [
+    ['Laskeutuminen alkureikään', t(I - R, E, D), 'E · D'],
+    ['Kierrokset ja neste', SY_ODOTUS, 'odotus'],
+    ['Poraus', t(R - Z, F, S), 'F · S'],
+    ['Nosto H', t(H, F, S), 'F · S'],
+    ['Hidastus ja neste pois', 2 * SY_ODOTUS, 'odotus'],
+    ['Ulosveto', t(I - nosto, E, D), 'E · D']
+  ];
+  Object.assign(o, { ok: true, Z, R, F, E, S, D, H, I, nosto, vaiheet, aika: vaiheet.reduce((s, x) => s + x[1], 0),
+    vfTyo: F * S, vfSisaan: E * D });
+  return o;
+}
+
+function syRivit(akt) {
+  const v = SY.v;
+  const sana = (kir, arvo) => {
+    const nakyy = arvo !== '';
+    if (kir === akt) return '<span class="ku-akt' + (nakyy ? '' : ' tyhja') + '">' + kir + (nakyy ? arvo : '…') + '</span>';
+    return nakyy ? '<span class="ku-sana">' + kir + arvo + '</span>' : '';
+  };
+  const nc = k => { const x = kuLuku(v[k]); return isFinite(x) ? kuNc(x) : ''; };
+  const t = SY_KIRJAIMET.map(k => [k, nc(k)]);
+  const r1 = ['G66', 'P8960'].concat(t.filter(x => x[1] !== '').map(x => x[0] + x[1])).join(' ');
+  const r1h = ['G66', 'P8960'].concat(t.map(x => sana(x[0], x[1])).filter(Boolean)).join(' ');
+  const iTaso = 'G00 Z' + kuNc(isFinite(kuLuku(v.I)) ? kuLuku(v.I) : 10);
+  return [['I-tasolle ennen G66:ta', iTaso, iTaso], ['Kutsu', r1, r1h], ['Viimeisen reiän jälkeen', 'G67', 'G67']];
+}
+
+function syRivi(id, sym, nimi, yks, ph) {
+  const arvo = SY.v[id] == null ? '' : SY.v[id];
+  return tyRiviHTML('', sym, nimi, yks, '<input type="text" inputmode="decimal" autocomplete="off" data-sy="' + id + '" value="' + esc(arvo) + '"' +
+    (ph ? ' placeholder="' + esc(ph) + '"' : '') + ' aria-label="' + esc(nimi) + '">', '');
+}
+
+function renderSyva() {
+  const juuri = document.getElementById('sySisalto');
+  if (!juuri) return;
+  document.querySelectorAll('#syOsiot [data-syosio]').forEach(b => b.classList.toggle('active', b.getAttribute('data-syosio') === SY.osio));
+  if (SY.osio === 'ohjeet') { juuri.innerHTML = syOhjeHTML(); return; }
+  if (SY.osio === 'halytykset') { juuri.innerHTML = syHalytysHTML(); return; }
+  const lisaAuki = ['E', 'D', 'H', 'I'].some(k => String(SY.v[k] || '').trim());
+  let h = '<div class="tulos-yla"><div class="result-card ku-yla" id="syYla"></div></div>';
+  h += '<div class="section-card" id="syKentat">';
+  h += '<div class="tyg"><div class="tyg-otsikko"><span>Reikä</span></div>' +
+    syRivi('Z', 'Z', 'Reiän pohja', 'mm', '') +
+    syRivi('R', 'R', 'Alkureiän pohja', 'mm', '1') + '</div>';
+  h += '<div class="tyg"><div class="tyg-otsikko"><span>Lastuaminen</span></div>' +
+    syRivi('F', 'F', 'Työsyöttö', 'mm/r', '') +
+    syRivi('S', 'S', 'Työkierrokset', '1/min', '1000') + '</div>';
+  h += '<details class="tyg ku-lisa"' + (lisaAuki ? ' open' : '') + '><summary class="tyg-otsikko"><span>Lisäasetukset</span></summary>' +
+    syRivi('E', 'E', 'Sisään ja ulos', 'mm/r', '= F') +
+    syRivi('D', 'D', 'Aloitus- ja lopetuskierrokset', '1/min', '200') +
+    syRivi('H', 'H', 'Nosto pohjasta', 'mm', '1') +
+    syRivi('I', 'I', 'Turva-asema', 'mm', '10') +
+    syRivi('n', 'n', 'Reikiä', 'kpl', '1') + '</details>';
+  h += '</div><div id="syTulos"></div>';
+  juuri.innerHTML = h;
+  syPaivita();
+}
+
+function syPaivita() {
+  const yla = document.getElementById('syYla');
+  if (!yla) return;
+  const o = syLaske();
+  const rivit = syRivit(SY.aktiivi && SY.aktiivi !== 'n' ? SY.aktiivi : '');
+  window.__syRivit = rivit;
+  let tila;
+  if (o.halytys) { const hh = SY_HALYTYKSET[o.halytys]; tila = '<div class="ku-tila virhe"><b>' + (3000 + o.halytys) + ' ' + esc(hh[0]) + '</b><span>' + esc(hh[2]) + '</span></div>'; }
+  else if (o.puuttuu.length) tila = '<div class="ku-tila odottaa">Puuttuu: ' + o.puuttuu.join(', ') + '</div>';
+  else tila = '<div class="ku-tila ok">✓ OK</div>';
+  tila += '<div class="ku-tila huom">O8960 ei vielä ajettu koneella – aja varovasti.</div>';
+  yla.innerHTML = rivit.map((r, i) =>
+    '<div class="ka-kutsu-otsikko">' + r[0] + '</div><div class="ku-kutsu-rivi"><code class="ku-kutsu copyable" data-sykopioi="' + i + '">' + r[2] + '</code>' +
+    '<button type="button" class="ku-kopioi" data-sykopioi="' + i + '">' + KA_KOPIOI_SVG + 'Kopioi</button></div>').join('') + tila;
+  const tEl = document.getElementById('syTulos');
+  if (!tEl) return;
+  if (!o.ok) { tEl.innerHTML = ''; return; }
+  const kpl = kuLuku(SY.v.n) > 0 ? Math.round(kuLuku(SY.v.n)) : 1;
+  const pala = (nimi, arvo) => '<div class="ku-pala"><span>' + nimi + '</span><b>' + arvo + '</b></div>';
+  const rivi = (nimi, arvo, lisa) => '<div class="ku-rivi"><span>' + nimi + '</span><b>' + arvo + '</b>' + (lisa ? '<em>' + lisa + '</em>' : '') + '</div>';
+  let h = '<div class="ku-palat">' +
+    pala('Porattava', kuMm(o.R - o.Z) + '<small> mm</small>') +
+    pala('Syöttö', Math.round(o.vfTyo) + '<small> mm/min</small>') +
+    pala('Reikä ~', kuSimAika(o.aika)) +
+    pala(kpl > 1 ? kpl + ' reikää ~' : 'Kesto ~', kuSimAika(o.aika * kpl)) + '</div>';
+  h += syEsikatselu(o);
+  h += '<details class="ku-laskenta"><summary>Vaiheet</summary><div class="result-card ku-lista">' +
+    o.vaiheet.map(x => rivi(x[0], kuSimAika(x[1]), x[2])).join('') +
+    rivi('Nostoasema', 'Z' + kuMm(o.nosto), 'Z + H') +
+    rivi('Sisääntulo', Math.round(o.vfSisaan) + ' mm/min', 'E · D') + '</div></details>';
+  tEl.innerHTML = h;
+}
+
+/* esikatselu sivulta: Z-suunta mittakaavassa (otsa Z0, I edessä), poran halkaisija suuntaa antava */
+function syEsikatselu(o) {
+  const W = 640, H = 120, zMax = o.I + Math.max(3, (o.I - o.Z) * 0.05), zMin = o.Z - Math.max(3, (o.I - o.Z) * 0.04);
+  const s = W / (zMax - zMin), X = z => ((zMax - z) * s).toFixed(1), y0 = 60, rr = 14;
+  const akt = SY.aktiivi;
+  const kir = (k, z, y) => '<text x="' + X(z) + '" y="' + y + '" class="' + (akt === k ? 'kk-teksti' : 'kk-pieni') + '" text-anchor="middle">' + k + '</text>';
+  const viiva = (k, z) => '<line x1="' + X(z) + '" y1="10" x2="' + X(z) + '" y2="' + (H - 18) + '" class="' + (akt === k ? 'kk-raja' : 'kk-apu') + '"/>';
+  /* aikajana animaatiolle: osuudet todellisista ajoista, lyhyet vähintään 6 % */
+  const vaiheet = [[o.I, o.R, o.vaiheet[0][1]], [o.R, o.R, o.vaiheet[1][1]], [o.R, o.Z, o.vaiheet[2][1]], [o.Z, o.nosto, o.vaiheet[3][1]], [o.nosto, o.nosto, o.vaiheet[4][1]], [o.nosto, o.I, o.vaiheet[5][1]]];
+  const yht = vaiheet.reduce((a, x) => a + x[2], 0);
+  let osuus = vaiheet.map(x => Math.max(0.06, x[2] / yht)); const sum = osuus.reduce((a, b) => a + b, 0); osuus = osuus.map(x => x / sum);
+  const pts = [o.I].concat(vaiheet.map(x => x[1])), kt = [0]; osuus.forEach((x, i) => kt.push(+(kt[i] + x).toFixed(4))); kt[kt.length - 1] = 1;
+  const xs = pts.map(z => (zMax - z) * s - (zMax - o.I) * s);
+  /* pora: kärki radan pisteessä (oikealle = −Z), varsi ulos otsan eteen */
+  const pora = '<g><rect x="' + (-W - 7) + '" y="' + (y0 - rr / 2) + '" width="' + W + '" height="' + rr + '" class="kk-runko-kok"/><path d="M-7 ' + (y0 - rr / 2) + ' L0 ' + y0 + ' L-7 ' + (y0 + rr / 2) + 'Z" class="kk-runko-kok"/>' +
+    '<animateTransform attributeName="transform" type="translate" dur="5s" repeatCount="indefinite" calcMode="linear" values="' + xs.map(x => (x + (zMax - o.I) * s).toFixed(1) + ' 0').join(';') + '" keyTimes="' + kt.join(';') + '"/></g>';
+  return '<div class="result-card kusim kusim-pieni"><div class="kusim-kuva"><svg class="kusim-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Syväporaus sivulta">' +
+    '<rect x="0" y="0" width="' + W + '" height="' + H + '" class="kk-ilma"/>' +
+    '<rect x="' + X(0) + '" y="10" width="' + (W - X(0)) + '" height="' + (H - 28) + '" class="kk-mat"/>' +
+    '<rect x="' + X(o.R) + '" y="' + (y0 - rr / 2 - 1) + '" width="' + (W - X(o.R)) + '" height="' + (rr + 2) + '" class="kk-ilma"/>' +            /* alkureikä */
+    '<rect x="' + X(o.Z) + '" y="' + (y0 - rr / 2) + '" width="' + (X(o.R) - X(o.Z)) + '" height="' + rr + '" class="kusim-poisto"/>' +          /* porattava */
+    '<line x1="' + X(0) + '" y1="10" x2="' + X(0) + '" y2="' + (H - 18) + '" class="kk-otsa"/>' +
+    viiva('Z', o.Z) + viiva('R', o.R) + viiva('I', o.I) + viiva('H', o.nosto) +
+    '<line x1="0" y1="' + y0 + '" x2="' + W + '" y2="' + y0 + '" class="kk-keski"/>' + pora +
+    kir('Z', o.Z, H - 4) + kir('R', o.R, H - 4) + kir('I', o.I, H - 4) + (akt === 'H' ? kir('H', o.nosto, 8) : '') +
+    '</svg></div></div>';
+}
+
+function syHalytysHTML() {
+  return '<p class="ku-ohje-intro">Kaikki hälytykset tulevat ennen ensimmäistä liikettä. Näytöllä 3000 + numero.</p><div class="ku-hal-lista">' +
+    Object.keys(SY_HALYTYKSET).map(n => { const x = SY_HALYTYKSET[n];
+      return '<div class="ku-hal"><div class="ku-hal-otsikko"><b>' + (3000 + Number(n)) + '</b><code>' + esc(x[0]) + '</code></div><div class="ku-hal-milloin">' + esc(x[1]) + '</div><div class="ku-hal-korjaus">' + esc(x[2]) + '</div></div>'; }).join('') + '</div>';
+}
+
+function syOhjeHTML() {
+  const taulu = (otsikot, rivit) => '<div class="ty-taulu-kehys"><table class="ty-taulu ku-taulu"><thead><tr>' + otsikot.map(x => '<th>' + x + '</th>').join('') +
+    '</tr></thead><tbody>' + rivit.map(r => '<tr>' + r.map((c, i) => '<td>' + (i === 0 ? '<b>' + c + '</b>' : c) + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+  return '<p class="ku-ohje-intro">O8960 v2.0 (15.12.2026). Jyrsinkara, pakka 1, Knoll-neste, poraus −Z. Ei vielä ajettu koneella.</p>' +
+    '<details class="ty-ryhma" open><summary><b>Ennen kutsua</b></summary><ul class="ku-lista-ohje">' +
+    '<li>Pora karassa, G43 H voimassa, kara seis (makro käynnistää M13)</li>' +
+    '<li>C päällä (M45), referenssi G28 H0, jarru kiinni (M68)</li>' +
+    '<li><b>Z I-tasolle ennen G66:ta</b> – 1. paikoitus ajetaan ennen makroa</li>' +
+    '<li>G67 ennen C-kääntöä – muuten C-rivi poraa</li>' +
+    '<li>Kara jää D-kierroksille, M05 viimeisen reiän jälkeen</li></ul></details>' +
+    '<details class="ty-ryhma"><summary><b>Kirjaimet</b></summary>' +
+    taulu(['', 'Merkitys', 'Oletus'], [['Z', 'Reiän pohja, abs', 'pakollinen, alle R'], ['R', 'Alkureiän pohja, abs', '1'], ['F', 'Työsyöttö mm/r', 'pakollinen'],
+      ['E', 'Sisään ja ulos mm/r', '= F'], ['S', 'Työkierrokset', '1000'], ['D', 'Aloitus- ja lopetuskierrokset', '200, ≤ S'],
+      ['H', 'Nosto pohjasta ennen kierrosten laskua', '1, Z + H ≤ R'], ['I', 'Turva-asema, abs', '10, > R ja > 0']]) + '</details>' +
+    '<details class="ty-ryhma"><summary><b>Mitä makro tekee</b></summary><ol class="ku-lista-ohje">' +
+    '<li>G99, neste pois, D-kierrokset M13</li><li>G00 Z = I</li><li>G01 Z = R syötöllä E</li>' +
+    '<li>S-kierrokset, M484 Knoll, odotus 2 s</li><li>G01 Z pohjaan syötöllä F</li><li>Nosto H, D-kierrokset, 2 s</li>' +
+    '<li>M485, M09, 2 s</li><li>G01 Z = I syötöllä E</li><li>Syöttötapa takaisin</li></ol></details>' +
+    '<details class="ty-ryhma"><summary><b>Pääohjelman malli</b></summary><pre class="sy-malli">Z10.            (I-TASO)\nG66 P8960 Z-150. R-20. F0.05 S1200. D150. H1. I10.\nG00 X0.         (REIKA 1)\nG00 X40.        (REIKA 2)\nG67\nG00 Z50.\nM69\nG00 C180.\nM68\nG00 Z10.\nG66 P8960 ...\nG00 X40.        (REIKA 3)\nG67\nM05</pre></details>' +
+    '<details class="ty-ryhma"><summary><b>Koodit</b></summary>' +
+    taulu(['Koodi', 'Merkitys'], [['M484 / M485', 'Knoll päälle / pois'], ['M13', 'Kara myötäpäivään + neste'], ['M45 / M46', 'C-akseli päälle / pois'],
+      ['M68 / M69', 'C-jarru kiinni / auki'], ['G04 P20000', '2 s tällä koneella'], ['#4005', 'Syöttötapa talteen']]) + '</details>' +
+    '<details class="ty-ryhma"><summary><b>Rajoitukset</b></summary><ul class="ku-lista-ohje">' +
+    '<li>Vain −Z ja pakka 1</li><li>R:n oletus 1 = ei alkureikää – syväporauksessa anna R aina</li>' +
+    '<li>Laskeutuminen I → R menee hitaasti E · D</li><li>Ei tarkista C-jarrua eikä poraa</li></ul></details>' +
+    '<div class="section-label">Esimerkit</div><div class="ku-esim">' +
+    SY_ESIMERKIT.map((x, i) => '<button type="button" class="filter-chip" data-syesim="' + i + '">' + esc(x[0]) + '</button>').join('') + '</div>';
+}
+const SY_ESIMERKIT = [
+  ['Z-150 alkureiästä R-20', { Z: '-150', R: '-20', F: '0.05', E: '0.1', S: '1200', D: '150', H: '1', I: '10' }],
+  ['Vain pakolliset', { Z: '-150', R: '-20', F: '0.05' }]
+];
+
+(function syKuuntelijat() {
+  const nak = document.getElementById('viewSyva');
+  if (!nak) return;
+  nak.addEventListener('focusin', e => {
+    const inp = e.target.closest('input[data-sy]');
+    if (inp) { SY.aktiivi = inp.getAttribute('data-sy'); syPaivita(); }
+  });
+  nak.addEventListener('focusout', () => {
+    setTimeout(() => {
+      const a = document.activeElement;
+      if (!(a && a.matches && a.matches('#viewSyva input[data-sy]')) && SY.aktiivi) { SY.aktiivi = ''; syPaivita(); }
+    }, 60);
+  });
+  nak.addEventListener('click', e => {
+    const t = e.target;
+    const inp = t.closest('input[data-sy]');
+    if (inp && SY.aktiivi !== inp.getAttribute('data-sy')) { SY.aktiivi = inp.getAttribute('data-sy'); syPaivita(); }
+    const os = t.closest('[data-syosio]');
+    if (os) { SY.osio = os.getAttribute('data-syosio'); syTallenna(); renderSyva(); window.scrollTo({ top: 0, behavior: 'instant' }); return; }
+    const esim = t.closest('[data-syesim]');
+    if (esim) { SY.v = Object.assign({}, SY_ESIMERKIT[Number(esim.getAttribute('data-syesim'))][1]); SY.osio = 'kutsu'; syTallenna(); renderSyva(); window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    const kop = t.closest('[data-sykopioi]');
+    if (kop && window.__syRivit) { const r = window.__syRivit[Number(kop.getAttribute('data-sykopioi'))]; if (r) copyText(r[1]); }
+  });
+  const syote = e => {
+    const inp = e.target.closest('input[data-sy]');
+    if (!inp) return;
+    SY.v[inp.getAttribute('data-sy')] = inp.value;
+    syTallenna(); syPaivita();
+  };
+  nak.addEventListener('input', syote);
+  nak.addEventListener('change', syote);
+})();
+
 (function tyKuuntelijat() {
   const v = document.getElementById('viewTyosto');
   if (!v) return;
@@ -14271,7 +14567,7 @@ document.querySelectorAll('.view > header .header-left').forEach(h => {
 });
 
 /* ---------- Tyhjennä: pieni nappi laskureiden otsikossa, kumottavissa ---------- */
-const TYH_NAKYMAT = ['viewJawCalc', 'viewSP2Calc', 'viewTyosto', 'viewKiilaura', 'viewKarki'];
+const TYH_NAKYMAT = ['viewJawCalc', 'viewSP2Calc', 'viewTyosto', 'viewKiilaura', 'viewKarki', 'viewSyva'];
 const TYH_IKONI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 21-4.3-4.3a2.4 2.4 0 0 1 0-3.4l9.6-9.6a2.4 2.4 0 0 1 3.4 0l5.6 5.6a2.4 2.4 0 0 1 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>';
 TYH_NAKYMAT.forEach(id => {
   const h = document.querySelector('#' + id + ' > header .header-left');
@@ -14310,6 +14606,10 @@ function tyhjennaNakyma() {
     ['pika', 'kiiht', 'v28'].forEach(k => { if (KU.v[k]) p[k] = KU.v[k]; });   /* koneen arvot säilyvät */
     KU.v = p; kuTallenna(); renderKiilaura();
     kumoa = () => { KU.v = ennen; kuTallenna(); renderKiilaura(); };
+  } else if (id === 'viewSyva') {
+    const ennen = Object.assign({}, SY.v);
+    SY.v = {}; syTallenna(); renderSyva();
+    kumoa = () => { SY.v = ennen; syTallenna(); renderSyva(); };
   } else if (id === 'viewKarki') {
     const ennen = Object.assign({}, KA.v);
     KA.v = {}; kaTallenna(); renderKarki();
