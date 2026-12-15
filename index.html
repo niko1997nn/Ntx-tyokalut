@@ -2428,7 +2428,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.91</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2565,7 +2565,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.91</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2689,7 +2689,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.91</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2727,7 +2727,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.91</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2763,7 +2763,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.91</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2889,7 +2889,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.91</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2929,7 +2929,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.91</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2947,7 +2947,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.91</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3110,7 +3110,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.91</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3144,7 +3144,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.91</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3176,7 +3176,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.91</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3244,7 +3244,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.91</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3287,7 +3287,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.91</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3307,7 +3307,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.90</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.91</footer>
   </div>
 
 </div>
@@ -11450,6 +11450,17 @@ function kuPaivita() {
   h += kuSimHTML(true, v, o);
   tEl.innerHTML = h;
   kuSimEsiAlusta();
+  kuPaivitaKuva();
+}
+/* avoin ohjekuva seuraa mittoja reaaliajassa: piirretään uudelleen vain, kun muoto tai teksti muuttuu */
+function kuPaivitaKuva() {
+  const el = document.getElementById('kuOhjeKuva');
+  if (!el || el.hidden || !el.dataset.k) return;
+  const g = kuKuvaGeo(), A = g.A;
+  const avain = [el.dataset.k, g.Lpx.toFixed(1), g.dx.toFixed(1), g.LtodTxt, A ? [A.vedot, A.T, A.A, A.ny, A.dy, A.k].join(',') : '-'].join('|');
+  if (el.dataset.geo === avain) return;
+  el.dataset.geo = avain;
+  kuNaytaKuva(el.dataset.k);
 }
 
 function kuHalytysHTML() {
@@ -11611,7 +11622,7 @@ function kuKuvaGeo() {
   /* kaari: L = Z − J, d = syvin nousu → kaaren tila pikseleinä samalla mittakaavalla kuin syvyys */
   g.Lpx = 40;
   if (A && A.Rk > 0 && isFinite(kuLuku(v.J))) g.Lpx = Math.max(10, Math.min(92, (A.Z - kuLuku(v.J)) * 40 / g.d));
-  g.LtodTxt = A && A.Rk > 0 && isFinite(kuLuku(v.J)) ? 'R' + kuMm(A.Rk) + ' · tila ' + kuMm(A.Z - kuLuku(v.J)) + ' mm' : '';
+  g.LtodTxt = A && A.Rk > 0 && isFinite(kuLuku(v.J)) ? 'R' + kuMm(A.Rk) + ' · tila ' + kuMm(A.Z - kuLuku(v.J)) + ' mm' + ((A.Z - kuLuku(v.J)) * 40 / g.d > 92 ? ' (kuvassa lyhennetty)' : '') : '';
   /* vinoura: pohjan kulma k = tan E → dx pikseleinä */
   g.dx = 110;
   if (A && A.k > 0) g.dx = Math.max(18, Math.min(232, 40 / A.k));
@@ -11698,6 +11709,7 @@ function kuNaytaKuva(k) {
   if (!m) { el.hidden = true; return; }
   const kkR = m[2] || k;
   const geo = kuKuvaGeo();
+  el.dataset.geo = [k, geo.Lpx.toFixed(1), geo.dx.toFixed(1), geo.LtodTxt, geo.A ? [geo.A.vedot, geo.A.T, geo.A.A, geo.A.ny, geo.A.dy, geo.A.k].join(',') : '-'].join('|');
   const rata = m[0] === 'sivu' ? kuRataSivu(kkR, geo) : m[0] === 'poikki' ? kuRataPoikki(kkR, geo) : '';
   const sivu = KU_KUVA_SIVU.replace('%VINO%', kuVinoRyhma(geo)).replace('%KAARI%', kuKaariRyhma(geo));
   let lisa = '';
