@@ -2429,7 +2429,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v3.97</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2566,7 +2566,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v3.97</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2690,7 +2690,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v3.97</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2728,7 +2728,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v3.97</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2764,7 +2764,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v3.97</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2890,7 +2890,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v3.97</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2930,7 +2930,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v3.97</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -2948,7 +2948,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v3.97</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3111,7 +3111,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v3.97</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3145,7 +3145,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v3.97</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3177,7 +3177,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v3.97</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3245,7 +3245,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v3.97</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3288,7 +3288,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v3.97</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3308,7 +3308,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.96</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v3.97</footer>
   </div>
 
 </div>
@@ -11747,21 +11747,21 @@ function kuRataPoikki(kk, g) {
   const A = g && g.A;
   /* terän leveys suhteessa uran leveyteen (ura 32 px) */
   const Tpx = A ? Math.max(8, Math.min(32, 32 * A.T / (A.A || A.T))) : 22;
-  const tera = '<rect x="' + (-Tpx / 2).toFixed(1) + '" y="-9" width="' + Tpx.toFixed(1) + '" height="9" class="kk-liikkuja"/>';
+  const tera = '<rect x="' + (-Tpx / 2).toFixed(1) + '" y="0" width="' + Tpx.toFixed(1) + '" height="9" class="kk-liikkuja"/>';
   if (kk === 'Q' && A) {
     const n = A.vedot, nk = Math.min(n, 6), seg = [];
-    for (let i = 0; i <= nk; i++) { const y = +(46 - 22 * i / nk).toFixed(1); if (i) seg.push(['G01', [[160, +(46 - 22 * (i - 1) / nk).toFixed(1)], [160, y]]]); seg.push(['TAUKO', [[160, y], [160, y]]]); }
+    for (let i = 0; i <= nk; i++) { const y = +(46 - 24 * i / nk).toFixed(1); if (i) seg.push(['G01', [[160, +(46 - 24 * (i - 1) / nk).toFixed(1)], [160, y]]]); seg.push(['TAUKO', [[160, y], [160, y]]]); }
     return kkRata(seg, Math.max(3, nk * 0.7), tera);
   }
   if (kk === 'B' && A && A.ny > 0) {
     const askel = 32 * A.dy / (A.A || A.T), seg = [], jarj = [0];
     for (let i = 1; i <= A.ny; i++) jarj.push(-i, i);
     let edel = 160;
-    jarj.concat([0]).forEach((m, i) => { const x = +(160 + m * askel).toFixed(1); if (i) seg.push(['G00', [[edel, 33], [x, 33]]]); seg.push(['TAUKO', [[x, 33], [x, 33]]]); edel = x; });
+    jarj.concat([0]).forEach((m, i) => { const x = +(160 + m * askel).toFixed(1); if (i) seg.push(['G00', [[edel, 22], [x, 22]]]); seg.push(['TAUKO', [[x, 22], [x, 22]]]); edel = x; });
     return kkRata(seg, Math.max(3, jarj.length * 0.8), tera);
   }
-  if (kk === 'Q') return kkRata([['G01', [[160, 51], [160, 45]]], ['TAUKO', [[160, 45], [160, 45]]], ['G01', [[160, 45], [160, 39]]], ['TAUKO', [[160, 39], [160, 39]]], ['G01', [[160, 39], [160, 33]]], ['TAUKO', [[160, 33], [160, 33]]]], 3.5, tera);
-  if (kk === 'B') return kkRata([['G00', [[160, 33], [150, 33]]], ['TAUKO', [[150, 33], [150, 33]]], ['G00', [[150, 33], [170, 33]]], ['TAUKO', [[170, 33], [170, 33]]], ['G00', [[170, 33], [160, 33]]], ['TAUKO', [[160, 33], [160, 33]]]], 3.5, tera);
+  if (kk === 'Q') return kkRata([['G01', [[160, 46], [160, 38]]], ['TAUKO', [[160, 38], [160, 38]]], ['G01', [[160, 38], [160, 30]]], ['TAUKO', [[160, 30], [160, 30]]], ['G01', [[160, 30], [160, 22]]], ['TAUKO', [[160, 22], [160, 22]]]], 3.5, tera);
+  if (kk === 'B') return kkRata([['G00', [[160, 22], [150, 22]]], ['TAUKO', [[150, 22], [150, 22]]], ['G00', [[150, 22], [170, 22]]], ['TAUKO', [[170, 22], [170, 22]]], ['G00', [[170, 22], [160, 22]]], ['TAUKO', [[160, 22], [160, 22]]]], 3.5, tera);
   if (kk === 'S') return kkRata([['G00', [[160, 60], [160, 51]]], ['TAUKO', [[160, 51], [160, 51]]], ['G01', [[160, 51], [160, 45]]], ['TAUKO', [[160, 45], [160, 45]]]], 3, tera);
   return '';
 }
