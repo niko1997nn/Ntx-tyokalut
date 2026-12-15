@@ -2445,7 +2445,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.11</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2583,7 +2583,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.11</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2708,7 +2708,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.11</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2747,7 +2747,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.11</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2784,7 +2784,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.11</footer>
   </div>
 
   <div class="view" id="viewSyva">
@@ -2821,7 +2821,7 @@
       </div>
       <div id="sySisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.11</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2948,7 +2948,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.11</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2989,7 +2989,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.11</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -3007,7 +3007,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.11</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3170,7 +3170,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.11</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3204,7 +3204,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.11</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3236,7 +3236,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.11</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3304,7 +3304,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.11</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3347,7 +3347,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.11</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3367,7 +3367,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.10</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.11</footer>
   </div>
 
 </div>
@@ -12627,7 +12627,7 @@ function syLaske() {
   if (Z >= R) return hal(9);
   if (I <= R) return hal(10);
   if (I <= 0) return hal(12);
-  const K = tyhja('K') ? F * S : n('K');
+  const K = tyhja('K') ? 1000 : n('K');
   if (!(K > 0)) return hal(13);
   const nosto = Z + H;
   if (nosto > R) return hal(11);
@@ -12695,7 +12695,7 @@ function renderSyva() {
     syRivi('S', 'S', 'Työkierrokset', '1/min', '1000') + '</div>';
   h += '<details class="tyg ku-lisa"' + (lisaAuki ? ' open' : '') + '><summary class="tyg-otsikko"><span>Lisäasetukset</span></summary>' +
     syRivi('E', 'E', 'Sisään alkureikään', 'mm/r', '= F') +
-    syRivi('K', 'K', 'Ulosveto', 'mm/min', '= F · S') +
+    syRivi('K', 'K', 'Ulosveto', 'mm/min', '1000') +
     syRivi('D', 'D', 'Aloitus- ja lopetuskierrokset', '1/min', '200') +
     syRivi('H', 'H', 'Nosto pohjasta', 'mm', '1') +
     syRivi('I', 'I', 'Turva-asema', 'mm', '10') +
@@ -12928,7 +12928,7 @@ function syOhjeHTML() {
     '<li>G67 viimeisen reiän jälkeen – muuten C-kääntö tai Z-vetäytyminen poraa</li></ul></details>' +
     '<details class="ty-ryhma"><summary><b>Kirjaimet</b></summary>' +
     taulu(['', 'Merkitys', 'Oletus'], [['Z', 'Reiän pohja, abs', 'pakollinen, alle R'], ['R', 'Alkureiän pohja, abs', '1'], ['F', 'Työsyöttö mm/r', 'pakollinen'],
-      ['E', 'Sisään alkureikään mm/r', '= F'], ['K', 'Ulosveto mm/min (G98)', '= F · S'], ['S', 'Työkierrokset', '1000'], ['D', 'Aloitus- ja lopetuskierrokset', '200, ≤ S'],
+      ['E', 'Sisään alkureikään mm/r', '= F'], ['K', 'Ulosveto mm/min (G98)', '1000'], ['S', 'Työkierrokset', '1000'], ['D', 'Aloitus- ja lopetuskierrokset', '200, ≤ S'],
       ['H', 'Nosto pohjasta ennen kierrosten laskua', '1, Z + H ≤ R'], ['I', 'Turva-asema, abs', '10, > R ja > 0']]) + '</details>' +
     '<details class="ty-ryhma"><summary><b>Mitä makro tekee</b></summary><ol class="ku-lista-ohje">' +
     '<li>G99, neste pois, D-kierrokset M13</li><li>G00 Z = I</li><li>G01 Z = R syötöllä E</li>' +
