@@ -2445,7 +2445,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.15</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2583,7 +2583,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.15</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2708,7 +2708,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.15</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2747,7 +2747,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.15</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2784,7 +2784,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.15</footer>
   </div>
 
   <div class="view" id="viewSyva">
@@ -2821,7 +2821,7 @@
       </div>
       <div id="sySisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.15</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2948,7 +2948,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.15</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2989,7 +2989,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.15</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -3007,7 +3007,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.15</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3170,7 +3170,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.15</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3204,7 +3204,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.15</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3236,7 +3236,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.15</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3304,7 +3304,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.15</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3347,7 +3347,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.15</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3367,7 +3367,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.14</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.15</footer>
   </div>
 
 </div>
@@ -4675,23 +4675,6 @@ function backupPayload() {
   p.saved = new Date().toISOString();
   return p;
 }
-function backupPayloadKone() {
-  return {
-    app: 'NTX3000_tyokalut',
-    version: 2,
-    saved: new Date().toISOString(),
-    pakat: PAKAT,
-    jaws: JAWS,
-    sp: SP,
-    tools: TOOLS,
-    types: TYPES,
-    materials: CUSTOM_MATERIALS,
-    brands: CUSTOM_BRANDS,
-    stock: STOCK,
-    saadot: SAADOT,
-    kappaleet: (typeof KAPPALEET !== 'undefined' ? KAPPALEET : [])
-  };
-}
 
 exportBtn.addEventListener('click', () => {
   try {
@@ -5256,7 +5239,6 @@ function inchToMm(txt) {
   return null;
 }
 
-const DRILL_TYPES = ['Pora', 'Syväreikäpora', 'Kalvin'];
 
 const K_TOOLS = 'ntx_tyokalulista_v1';
 const K_TYPES = 'ntx_tyokalutyypit_v2';
@@ -5452,7 +5434,6 @@ function statusChipClass(st) {
    stock ja min ovat tekstiä kuten muutkin kentät; tyhjä = ei tiedossa.
    ----------------------------------------------------------------- */
 const K_STOCK = 'ntx_terapalavarasto_v1';
-const STOCK_LOG_MAX = 300;
 function loadStock() {
   const d = store.getJSON(K_STOCK);
   return Array.isArray(d) ? d.filter(r => r && r.uid && r.code) : [];
@@ -5890,7 +5871,6 @@ function inputHTML(uid, field, value, type) {
   return type === 'signed' ? '<div class="num-wrap">' + inp + signBtn(value) + '</div>' : inp;
 }
 function signBtn(value) {
-  const neg = String(value == null ? '' : value).trim().charAt(0) === '-';
   return ''; /* ±-napit poistettu: miinus tulee näppäimistöstä */
 }
 function selectHTML(uid, field, value, options) {
@@ -6200,36 +6180,6 @@ function arvoTeksti(kentta, luku) {
   return String(Math.round(luku * 1000) / 1000);
 }
 
-function calcCut(x, c) {
-  const p = typeProps(x.typeId);
-  const out = { n: NaN, vf: NaN, nLaskettu: false, vfKaava: '' };
-  const montaSarmaa = !!p.teeth || x.multiEdge === '1';
-  const D = toolCutDia(x);
-  const vc = num(c.vc);
-  const z = num(x.teeth);
-  const fz = num(c.fz);
-  const f = num(c.f);
-
-  const nSyotetty = num(c.rpm);
-  if (!isNaN(vc) && !isNaN(D) && D > 0) {
-    out.n = 1000 * vc / (Math.PI * D);
-    out.nLaskettu = true;
-  }
-  if (!isNaN(nSyotetty)) { out.n = nSyotetty; out.nLaskettu = false; }
-
-  if (isFinite(out.n)) {
-    if (montaSarmaa && !isNaN(z) && z > 0 && !isNaN(fz)) {
-      /* monihampainen terä: pöytäsyöttö hammaskohtaisesta syötöstä */
-      out.vf = out.n * z * fz;
-      out.vfKaava = 'n \u00D7 z \u00D7 fz';
-    } else if (!isNaN(f) && f > 0) {
-      /* pora ja muu yksihampainen: pöytäsyöttö kierroskohtaisesta syötöstä */
-      out.vf = out.n * f;
-      out.vfKaava = 'n \u00D7 f';
-    }
-  }
-  return out;
-}
 
 
 
@@ -6594,7 +6544,6 @@ function lukutilaHTML(x) {
   if ((p.teeth || x.multiEdge === '1') && has(x.teeth)) ruudut.push(arvoRuutu('Hampaat', 'z' + x.teeth));
   if (p.thread && has(x.threadSize)) ruudut.push(arvoRuutu('Kierre', x.threadSize));
   if (p.dir && has(x.threadDir))  ruudut.push(arvoRuutu('Pyörintä', x.threadDir, isReverseDir(x.threadDir) ? 'neg' : ''));
-  const tausta = [];
 
   const palat = kaikkiPalat(x);
   const palaRivit = palat.map(pl =>
@@ -9376,7 +9325,7 @@ function tarkistaKello(palvelinAika) {
 function syncLahetä(hiljainen) {
   saveSync();
   if (hiljainen) {
-    if (!SYNC.url || SYNC.key.length < 12) return;
+    if (!/^https:\/\//.test(SYNC.url) || SYNC.key.length < 12) return;
     /* edellinen lähetys on vielä kesken: ei hukata muutosta, vaan yritetään pian uudelleen */
     if (lahetysKesken) { ajastaLahetys(); return; }
   } else if (!syncAsetuksetOk()) return;
@@ -10111,12 +10060,6 @@ function tyAikaOsat(min) {
   if (s < 60) return [String(s), 's'];
   if (s < 3600) return [Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'), 'min'];
   return [Math.floor(s / 3600) + ':' + String(Math.floor(s / 60) % 60).padStart(2, '0'), 'h'];
-}
-function tyAikaTeksti(min) {
-  if (!isFinite(min)) return '—';
-  const s = Math.round(min * 60);
-  if (s < 60) return s + ' s';
-  return Math.floor(s / 60) + ' min ' + String(s % 60).padStart(2, '0') + ' s';
 }
 
 function tySyottoTeksti(v) {
@@ -11261,7 +11204,7 @@ function kuSimPiirra(t) {
   const p = [pts[j - 1][0] + (pts[j][0] - pts[j - 1][0]) * w, pts[j - 1][1] + (pts[j][1] - pts[j - 1][1]) * w];
   const X = S.X, Y = S.Y, s = S.s;
   /* terä: hammas reunasta runkoon, runko oikealle */
-  const hamYla = p[1], hamAla = p[1] - (S.Hr - S.Dr / 2), runYla = hamAla, runAla = hamAla - S.Dr;
+  const hamYla = p[1], hamAla = p[1] - (S.Hr - S.Dr / 2), runYla = hamAla;
   const h = document.getElementById('kusimHammas'), rk = document.getElementById('kusimRunko');
   h.setAttribute('x', X(p[0])); h.setAttribute('y', Y(hamYla)); h.setAttribute('width', (S.tz * s).toFixed(1)); h.setAttribute('height', ((hamYla - hamAla) * s).toFixed(1));
   rk.setAttribute('x', X(p[0])); rk.setAttribute('y', Y(runYla)); rk.setAttribute('width', ((S.zMax + 50 - p[0]) * s).toFixed(1)); rk.setAttribute('height', (S.Dr * s).toFixed(1));
@@ -11313,14 +11256,6 @@ function kuSimEsiAlusta() {
     if (S.kay) { kuSimToista(false); return; }
     S.nopeus = S.kesto / 4; S.t = 0; kuSimToista(true);
   });
-}
-function kuSimAlusta() {
-  if (!KUSIM || !document.getElementById('kusimTera')) return;
-  KUSIM.t = 0; kuSimPiirra(0);
-  const S = KUSIM;
-  document.getElementById('kusimToista').addEventListener('click', () => kuSimToista(!S.kay));
-  document.getElementById('kusimNopeus').addEventListener('change', e => { S.nopeus = Number(e.target.value) || 1; });
-  document.getElementById('kusimLiuku').addEventListener('input', e => { kuSimPiirra(Number(e.target.value) / 1000 * S.kesto); });
 }
 
 function kuSyotteet() {
@@ -11835,11 +11770,10 @@ function kkRata(segs, kesto, liikkuja) {
 }
 /* terän pää sivulta: leikkaava reuna ylhäällä vasemmalla (= radan piste) */
 const KK_HAMMAS = '<rect x="0" y="0" width="9" height="12" class="kk-liikkuja"/>';
-const KK_PISTE = '<circle r="3.5" class="kk-liikkuja"/>';
 /* sivukuvan rata: lähtötaso x288, turvataso y110, pohja y66, uran loppu x96 */
 function kuRataSivu(kk, g) {
   g = g || { Lpx: 40, dx: 110 };
-  const t = 110, ul = [[288, t]];
+  const t = 110;
   const suora = (y, loppu) => [['G00', [[288, t], [288, y]]], ['G01', [[288, y], [loppu, y]]], ['G00', [[loppu, y], [loppu, t]]], ['G00', [[loppu, t], [288, t]]]];
   if (KU.tyyppi === 'kartio' && ['Z', 'R', 'K', 'F', 'V', 'D', 'ks', 'J'].indexOf(kk) !== -1) {
     const yB = x => +(58 + (240 - x) * 8 / 216).toFixed(1), tt = 106;   /* veto menee takaotsan (x24) yli x8:aan, paluu reiän sisällä */
@@ -11900,59 +11834,39 @@ function kuNaytaKuva(k) {
   el.dataset.geo = [k, KU.tyyppi, geo.kartioJ, geo.zRajaPx, geo.Lpx.toFixed(1), geo.dx.toFixed(1), geo.LtodTxt, geo.A ? [geo.A.vedot, geo.A.T, geo.A.A, geo.A.ny, geo.A.dy, geo.A.k].join(',') : '-'].join('|');
   const rata = m[0] === 'sivu' ? kuRataSivu(kkR, geo) : m[0] === 'poikki' ? kuRataPoikki(kkR, geo) : '';
   const sivu = kuKuvaSivu(geo);
-  let lisa = '';
   if (kkR === 'Z' && KU.tyyppi === 'vino') m = [m[0], 'Raja'];
-  if (kkR === 'J' && geo.LtodTxt) lisa = ' · ' + geo.LtodTxt;
-  if (kkR === 'Q' && geo.A) lisa = ' · ' + geo.A.vedot + ' vetoa' + (geo.A.vedot > 6 ? ' (kuvassa 6)' : '');
-  if (kkR === 'B' && geo.A && geo.A.yAsemat > 1) lisa = ' · ' + geo.A.yAsemat + ' Y-asemaa';
-  if ((kkR === 'E' || kkR === 'W') && geo.A && geo.A.k > 0) lisa = ' · ' + kuMm(Math.atan(geo.A.k) * 180 / Math.PI, 1) + '°';
   el.innerHTML = kkPelkistys(({ poikki: KU_KUVA_POIKKI, tera: KU_KUVA_TERA, tvr: KU_KUVA_TVR, tvo: KU_KUVA_TVO }[m[0]] || sivu).replace(/<\/svg>$/, rata + '</svg>')) +
     '<div class="ku-ohjekuva-teksti"><span>' + esc(m[1]) + '</span><button type="button" class="ku-ohjekuva-sulje" tabindex="-1" aria-label="Sulje kuva">×</button></div>';
   const kk = m[2] || k;
   el.querySelectorAll('[data-k]').forEach(g => g.classList.toggle('kor', g.getAttribute('data-k').split(' ').indexOf(kk) !== -1));
   const svg = el.querySelector('svg');
   if (svg) svg.classList.toggle('muoto', ['E', 'W', 'D', 'ks'].indexOf(kk) !== -1);
-  const oliAuki = !el.hidden;
   el.hidden = false;
   el.dataset.k = k;
-  if (kuKelluvaKuva()) {
-    kuSijoitaKuva();
-    /* numeronäppäimistö aukeaa ja sivu vierittää hetken päästä: sijoitetaan uudelleen */
-    setTimeout(kuSijoitaKuva, 120); setTimeout(kuSijoitaKuva, 350);
-    return;
-  }
-  /* kuva kasvattaa yläpalkkia: pidetään aktiivinen kenttä palkin ja numeronäppäimistön välissä */
-  if (!oliAuki) requestAnimationFrame(() => {
-    const inp = document.activeElement && document.activeElement.matches && document.activeElement.matches('input[data-ku]') ? document.activeElement : document.querySelector('#viewKiilaura input[data-ku="' + k + '"]');
-    const yla = document.querySelector('#viewKiilaura .tulos-yla');
-    if (!inp || !yla) return;
-    const r = inp.getBoundingClientRect(), ylaAla = yla.getBoundingClientRect().bottom;
-    const np = document.querySelector('.numpad.auki');
-    const alaRaja = np ? np.getBoundingClientRect().top : window.innerHeight;
-    if (r.top < ylaAla + 8) window.scrollBy(0, r.top - ylaAla - 8);
-    else if (r.bottom > alaRaja - 8) window.scrollBy(0, r.bottom - alaRaja + 8);
-  });
+  kuSijoitaKuva();
+  /* numeronäppäimistö aukeaa ja sivu vierittää hetken päästä: sijoitetaan uudelleen */
+  setTimeout(kuSijoitaKuva, 120); setTimeout(kuSijoitaKuva, 350);
 }
 
 /* tietokoneella kuva kelluu kentän vieressä eikä siirrä sivun sisältöä */
 function kuTietokone() { return window.matchMedia && window.matchMedia('(min-width: 900px) and (pointer: fine)').matches; }
-function kuKelluvaKuva() { return true; }
-function kuSijoitaKuva() {
-  const el = document.getElementById('kuOhjeKuva'), juuri = document.getElementById('kuSisalto');
+/* kelluva ohjekuva (kiilaura, kärki, syväporaus): puhelimella rivin nimen päällä yläpalkin ja numeronäppäimistön välissä,
+   tietokoneella kentän vieressä */
+const OHJEKUVAT = [['kuOhjeKuva', 'kuSisalto', 'viewKiilaura', 'data-ku'], ['kaKuva', 'kaSisalto', 'viewKarki', 'data-ka'], ['syKuva', 'sySisalto', 'viewSyva', 'data-sy']];
+function ohjeKuvaSijoita(elId, juuriId, nakId, attr) {
+  const el = document.getElementById(elId), juuri = document.getElementById(juuriId);
   if (!el || !juuri || el.hidden) return;
   if (el.parentElement !== juuri) juuri.appendChild(el);
   el.classList.add('kelluva');
-  const inp = document.querySelector('#viewKiilaura input[data-ku="' + el.dataset.k + '"]');
+  const inp = document.querySelector('#' + nakId + ' input[' + attr + '="' + el.dataset.k + '"]');
   const rivi = inp && (inp.closest('.tyr') || inp);
   if (!rivi) return;
   const jr = juuri.getBoundingClientRect(), r = rivi.getBoundingClientRect();
   if (!kuTietokone()) {
-    /* puhelin: pieni ikkuna rivin nimen päälle, syöttöruutu jää näkyviin; pysyy yläpalkin ja numeronäppäimistön välissä */
     const ir = inp.getBoundingClientRect();
-    const lev = Math.max(160, Math.min(250, ir.left - jr.left - 10));
-    el.style.width = lev + 'px';
+    el.style.width = Math.max(160, Math.min(250, ir.left - jr.left - 10)) + 'px';
     el.style.left = '0px';
-    const yla = document.querySelector('#viewKiilaura .tulos-yla');
+    const yla = document.querySelector('#' + nakId + ' .tulos-yla');
     const np = document.querySelector('.numpad.auki');
     const minY = (yla ? yla.getBoundingClientRect().bottom : 0) + 4;
     const maxY = (np ? np.getBoundingClientRect().top : window.innerHeight) - 4;
@@ -11969,13 +11883,12 @@ function kuSijoitaKuva() {
   else if (vapaa >= 320) vasen = vapaa;
   else if (r.left + r.width / 2 < jr.left + jr.width / 2) vasen = jr.width / 2 + vali;
   else vasen = vali;
-  let ylaReuna = r.top - jr.top + r.height / 2 - el.offsetHeight / 2;
-  ylaReuna = Math.max(ylaReuna, 0);
   el.style.left = vasen + 'px';
-  el.style.top = ylaReuna + 'px';
+  el.style.top = Math.max(r.top - jr.top + r.height / 2 - el.offsetHeight / 2, 0) + 'px';
 }
-window.addEventListener('resize', () => { if (typeof KU !== 'undefined' && document.getElementById('kuOhjeKuva')) kuSijoitaKuva(); });
-window.addEventListener('scroll', () => { const el = document.getElementById('kuOhjeKuva'); if (el && !el.hidden && !kuTietokone()) kuSijoitaKuva(); }, { passive: true });
+function kuSijoitaKuva() { ohjeKuvaSijoita.apply(null, OHJEKUVAT[0]); }
+window.addEventListener('resize', () => OHJEKUVAT.forEach(x => ohjeKuvaSijoita.apply(null, x)));
+window.addEventListener('scroll', () => { if (!kuTietokone()) OHJEKUVAT.forEach(x => ohjeKuvaSijoita.apply(null, x)); }, { passive: true });
 
 /* ---------- tapahtumat ---------- */
 (function kuKuuntelijat() {
@@ -12381,39 +12294,7 @@ function kaNaytaKuva(k) {
   setTimeout(kaSijoitaKuva, 120); setTimeout(kaSijoitaKuva, 350);
 }
 /* pieni kelluva ikkuna kuten kiilaurassa: puhelimella rivin nimen päällä, tietokoneella kentän vieressä */
-function kaSijoitaKuva() {
-  const el = document.getElementById('kaKuva'), juuri = document.getElementById('kaSisalto');
-  if (!el || !juuri || el.hidden) return;
-  const inp = document.querySelector('#viewKarki input[data-ka="' + el.dataset.k + '"]');
-  const rivi = inp && (inp.closest('.tyr') || inp);
-  if (!rivi) return;
-  const jr = juuri.getBoundingClientRect(), r = rivi.getBoundingClientRect();
-  if (!kuTietokone()) {
-    const ir = inp.getBoundingClientRect();
-    el.style.width = Math.max(160, Math.min(250, ir.left - jr.left - 10)) + 'px';
-    el.style.left = '0px';
-    const yla = document.querySelector('#viewKarki .tulos-yla');
-    const np = document.querySelector('.numpad.auki');
-    const minY = (yla ? yla.getBoundingClientRect().bottom : 0) + 4;
-    const maxY = (np ? np.getBoundingClientRect().top : window.innerHeight) - 4;
-    let y = ir.top + ir.height / 2 - el.offsetHeight / 2;
-    y = Math.min(Math.max(y, minY), maxY - el.offsetHeight);
-    el.style.top = (y - jr.top) + 'px';
-    return;
-  }
-  el.style.width = '';
-  const lev = 260, vali = 16;
-  let vasen;
-  const vapaa = inp.getBoundingClientRect().left - jr.left - lev - vali;   /* tyhjä tila rivin nimen ja kentän välissä */
-  if (window.innerWidth - jr.right >= lev + vali * 2) vasen = jr.width + vali;
-  else if (vapaa >= 320) vasen = vapaa;
-  else if (r.left + r.width / 2 < jr.left + jr.width / 2) vasen = jr.width / 2 + vali;
-  else vasen = vali;
-  el.style.left = vasen + 'px';
-  el.style.top = Math.max(r.top - jr.top + r.height / 2 - el.offsetHeight / 2, 0) + 'px';
-}
-window.addEventListener('resize', () => { if (document.getElementById('kaKuva')) kaSijoitaKuva(); });
-window.addEventListener('scroll', () => { const el = document.getElementById('kaKuva'); if (el && !el.hidden && !kuTietokone()) kaSijoitaKuva(); }, { passive: true });
+function kaSijoitaKuva() { ohjeKuvaSijoita.apply(null, OHJEKUVAT[1]); }
 (function kaKuuntelijat() {
   const nak = document.getElementById('viewKarki');
   if (!nak) return;
@@ -12870,39 +12751,7 @@ function syPaivitaKuva() {
   if (el.dataset.geo === JSON.stringify(syKuvaGeo())) return;
   syNaytaKuva(el.dataset.k);
 }
-function sySijoitaKuva() {
-  const el = document.getElementById('syKuva'), juuri = document.getElementById('sySisalto');
-  if (!el || !juuri || el.hidden) return;
-  const inp = document.querySelector('#viewSyva input[data-sy="' + el.dataset.k + '"]');
-  const rivi = inp && (inp.closest('.tyr') || inp);
-  if (!rivi) return;
-  const jr = juuri.getBoundingClientRect(), r = rivi.getBoundingClientRect();
-  if (!kuTietokone()) {
-    const ir = inp.getBoundingClientRect();
-    el.style.width = Math.max(160, Math.min(250, ir.left - jr.left - 10)) + 'px';
-    el.style.left = '0px';
-    const yla = document.querySelector('#viewSyva .tulos-yla');
-    const np = document.querySelector('.numpad.auki');
-    const minY = (yla ? yla.getBoundingClientRect().bottom : 0) + 4;
-    const maxY = (np ? np.getBoundingClientRect().top : window.innerHeight) - 4;
-    let y = ir.top + ir.height / 2 - el.offsetHeight / 2;
-    y = Math.min(Math.max(y, minY), maxY - el.offsetHeight);
-    el.style.top = (y - jr.top) + 'px';
-    return;
-  }
-  el.style.width = '';
-  const lev = 260, vali = 16;
-  let vasen;
-  const vapaa = inp.getBoundingClientRect().left - jr.left - lev - vali;
-  if (window.innerWidth - jr.right >= lev + vali * 2) vasen = jr.width + vali;
-  else if (vapaa >= 320) vasen = vapaa;
-  else if (r.left + r.width / 2 < jr.left + jr.width / 2) vasen = jr.width / 2 + vali;
-  else vasen = vali;
-  el.style.left = vasen + 'px';
-  el.style.top = Math.max(r.top - jr.top + r.height / 2 - el.offsetHeight / 2, 0) + 'px';
-}
-window.addEventListener('resize', () => { if (document.getElementById('syKuva')) sySijoitaKuva(); });
-window.addEventListener('scroll', () => { const el = document.getElementById('syKuva'); if (el && !el.hidden && !kuTietokone()) sySijoitaKuva(); }, { passive: true });
+function sySijoitaKuva() { ohjeKuvaSijoita.apply(null, OHJEKUVAT[2]); }
 
 function syHalytysHTML() {
   return '<p class="ku-ohje-intro">Kaikki hälytykset tulevat ennen ensimmäistä liikettä. Näytöllä 3000 + numero.</p><div class="ku-hal-lista">' +
@@ -14287,7 +14136,6 @@ function tyPiirraLinkki() {
 /* laskimen arvot työkalun materiaaliriville */
 function tyArvotRiville() {
   const m = TY.tila, k = TY.k[m] || {}, o = tyLaske();
-  const kok = v => (isFinite(v) && v > 0) ? String(Math.round(v)) : '';
   const uusi = {};
   if (TY.ohjaa === 'n') { uusi.rpm = has(k.n) ? String(k.n) : ''; uusi.vc = ''; }
   else { uusi.vc = has(k.vc) ? String(k.vc) : ''; uusi.rpm = ''; }
