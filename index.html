@@ -2094,6 +2094,28 @@
   .sy-miten { font-size: 13px; color: var(--text-dim); margin: 4px 0 8px; }
   .sy-miten summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 4px 0; }
   .sy-miten ol { margin: 6px 0 4px 18px; padding: 0; line-height: 1.5; }
+  /* puhelin: Makrot-välilehti */
+  .makro-tab, .makro-valinta { display: none !important; }
+  @media (max-width: 600px) {
+    body.makroryhma .makro-tab { display: flex !important; }
+    body.makroryhma .tabbar .tab-btn[data-tool="viewKiilaura"], body.makroryhma .tabbar .tab-btn[data-tool="viewKarki"], body.makroryhma .tabbar .tab-btn[data-tool="viewSyva"] { display: none !important; }
+    body.makroryhma .makro-valinta { display: flex !important; flex-wrap: nowrap; margin-bottom: 0; }
+    .makro-valinta .seg-btn { flex: 1 1 0; }
+    body.makroryhma .tab-btn { letter-spacing: -0.03em; font-size: 10px; padding-left: 0; padding-right: 0; }
+    body.makroryhma .tab-btn span[data-lyhyt] { font-size: 10px; }
+    body.makroryhma .tab-btn span[data-lyhyt]::after { content: none; }
+    @media (max-width: 385px) { body.makroryhma .tab-btn, body.makroryhma .tab-btn span[data-lyhyt] { font-size: 9px; letter-spacing: -0.04em; } }
+    #viewKiilaura > main, #viewKarki > main, #viewSyva > main { padding-top: 10px; gap: 12px; }
+    #kuOsiot, #kaOsiot, #syOsiot { margin-bottom: 0; }
+  }
+  /* tietokone: otsikko samaan linjaan sisällön kanssa */
+  @media (min-width: 700px) { .view > header { max-width: 860px; width: 100%; margin-left: auto; margin-right: auto; } }
+  @media (min-width: 900px) and (pointer: fine) {
+    .view > header { max-width: 1080px; }
+    #syKentat { column-count: 2; column-gap: 32px; }
+    #syKentat > .tyg { break-inside: avoid; }
+  }
+  .ku-kutsu-rivi { align-items: center; }
   .sy-malli { font: 12px/1.5 var(--mono); background: var(--panel-2); border-radius: 8px; padding: 10px 12px; overflow-x: auto; margin: 6px 0; }
   /* ═══ KÄRKI ═══ */
   .ka-kutsu-otsikko { font: 600 10.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--text-dim); margin: 2px 0 3px; }
@@ -2445,7 +2467,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.18</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2583,7 +2605,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.18</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2708,7 +2730,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.18</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2747,7 +2769,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.18</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2784,7 +2806,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.18</footer>
   </div>
 
   <div class="view" id="viewSyva">
@@ -2821,7 +2843,7 @@
       </div>
       <div id="sySisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.18</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2948,7 +2970,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.18</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2989,7 +3011,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.18</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -3007,7 +3029,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.18</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3170,7 +3192,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.18</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3204,7 +3226,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.18</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3236,7 +3258,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.18</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3304,7 +3326,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.18</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3347,7 +3369,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.18</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3367,7 +3389,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.17</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.18</footer>
   </div>
 
 </div>
@@ -4046,6 +4068,7 @@ function historiaKerros() {
 }
 function showView(id, sailytaVieritys) {
   const vaihtuu = nykyinenNakyma() !== id;
+  if (['viewKiilaura', 'viewKarki', 'viewSyva'].indexOf(id) >= 0) viimeMakro = id;
   if (vaihtuu) historiaTallennaVieritys();
   VIEWS.forEach(v => document.getElementById(v).classList.toggle('active', v === id));
   if (!sailytaVieritys) window.scrollTo({ top: 0, behavior: 'instant' });
@@ -9640,6 +9663,29 @@ function machineAbbr(nimi) {
   return (osa.slice(0, 9) || 'CNC').toUpperCase();
 }
 
+const MAKRO_NAKYMAT = ['viewKiilaura', 'viewKarki', 'viewSyva'];
+var viimeMakro = '';
+document.querySelectorAll('.tabbar').forEach(palkki => {
+  const eka = palkki.querySelector('[data-tool="viewKiilaura"]');
+  if (!eka) return;
+  const nak = palkki.closest('.view').id, b = document.createElement('button');
+  b.className = 'tab-btn makro-tab' + (MAKRO_NAKYMAT.indexOf(nak) < 0 ? '' : ' active');
+  b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 14l4 3-4 3z"/></svg><span>Makrot</span>';
+  b.addEventListener('click', () => {
+    if (MAKRO_NAKYMAT.indexOf(nak) >= 0) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    const kone = activeMachine(), nakyvat = MAKRO_NAKYMAT.filter(v => tabNakyy(kone, TAB_DEFS.find(d => d[1] === v)[0]));
+    showView(nakyvat.indexOf(viimeMakro) >= 0 ? viimeMakro : nakyvat[0]);
+  });
+  palkki.insertBefore(b, eka);
+});
+MAKRO_NAKYMAT.forEach(v => {
+  const r = document.createElement('div');
+  r.className = 'seg-row nv-seg makro-valinta';
+  r.innerHTML = [['viewKiilaura', 'Kiilaura'], ['viewKarki', 'Kärki'], ['viewSyva', 'Poraus']].map(([a, n]) =>
+    '<button type="button" class="seg-btn' + (a === v ? ' active' : '') + '" data-makro="' + a + '"><span class="seg-name">' + n + '</span></button>').join('');
+  r.addEventListener('click', e => { const b = e.target.closest('[data-makro]'); if (b && b.getAttribute('data-makro') !== v) showView(b.getAttribute('data-makro')); });
+  const main = document.querySelector('#' + v + ' > main'); main.insertBefore(r, main.firstChild);
+});
 function paivitaValilehdet() {
   const kone = activeMachine();
   TAB_DEFS.forEach(([avain, view]) => {
@@ -9648,6 +9694,10 @@ function paivitaValilehdet() {
       btn.style.display = nakyy ? '' : 'none';
     });
   });
+  /* puhelimella makrosivut yhden "Makrot"-välilehden alla, jos niitä on vähintään kaksi näkyvissä */
+  const makrot = MAKRO_NAKYMAT.filter(v => tabNakyy(kone, TAB_DEFS.find(d => d[1] === v)[0]));
+  document.body.classList.toggle('makroryhma', makrot.length > 1);
+  document.querySelectorAll('.makro-valinta [data-makro]').forEach(b => { b.style.display = makrot.indexOf(b.getAttribute('data-makro')) < 0 ? 'none' : ''; });
   /* jos nykyinen näkymä piilotettiin, siirrytään ensimmäiseen näkyvään */
   const auki = VIEWS.find(v => document.getElementById(v).classList.contains('active'));
   const paaNakyma = TAB_DEFS.find(([, view]) => view === auki);
@@ -11905,7 +11955,7 @@ function ohjeKuvaSijoita(elId, juuriId, nakId, attr) {
   let vasen;
   const vapaa = inp.getBoundingClientRect().left - jr.left - lev - vali;   /* tyhjä tila rivin nimen ja kentän välissä */
   if (window.innerWidth - jr.right >= lev + vali * 2) vasen = jr.width + vali;
-  else if (vapaa >= 320) vasen = vapaa;
+  else if (vapaa >= 320 && r.width > jr.width * 0.6) vasen = vapaa;   /* kahdessa sarakkeessa kuva viereiseen sarakkeeseen */
   else if (r.left + r.width / 2 < jr.left + jr.width / 2) vasen = jr.width / 2 + vali;
   else vasen = vali;
   el.style.left = vasen + 'px';

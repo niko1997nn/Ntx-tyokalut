@@ -19,6 +19,8 @@ Nikon NTX3000-käyttäjäsovellus. Vastaa suomeksi, lyhyesti. Sovelluksessa ei p
 tools/viewToolList, jaw/viewJawCalc (aloitus), sp2/viewSP2Calc, tyosto/viewTyosto, kappaleet/viewKappaleet, kiilaura/viewKiilaura, karki/viewKarki, syva/viewSyva. Lisäksi Tarkistus ja Asetukset (`viewData`).
 Uutta näkymää lisättäessä päivitä: näkymän HTML (kloonaa olemassa oleva), tabbar-napit kaikkiin näkymiin, `TAB_DEFS`, `VIEWS`, showView-render-hook, `META_AVAIMET`, `LASKURIT`, `TYH_NAKYMAT` ja tyhjennä-haara.
 
+Puhelimella (≤ 600 px) makrosivut ovat yhden Makrot-välilehden alla (`MAKRO_NAKYMAT`, `.makro-tab`, `.makro-valinta`), jos niitä on näkyvissä vähintään kaksi. Uusi makrosivu lisätään myös sinne.
+
 ## Makrovälilehdet (vain kutsut, ohjeet ja laskenta – EI makrokoodia)
 - Yhteinen malli: tila-objekti (KU/KA/SY), `xxLaske` toistaa makron tarkistukset samassa järjestyksessä ja antaa hälytysnumeron (3000 + n), `xxRivit` kopioitava kutsu (vain annetut kirjaimet, `kuNc` aina desimaalipisteellä), sivut Kutsu / Ohjeet / Hälytykset.
 - Kelluva animoitu ohjekuva per kenttä: `ohjeKuvaSijoita` (yhteinen), SVG-apurit `kkM`, `kkA`, `KK_DEFS`, liikerata `kkRata` (G00 punainen katkoviiva, G01 vihreä), `kkPelkistys`. Kuvan muoto lasketaan arvoista ja päivittyy reaaliajassa.
