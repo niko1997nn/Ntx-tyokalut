@@ -3,7 +3,7 @@
      Välimuistissa oleva kopio käytetään vain, jos verkkoa ei ole.
    - Fontit ja kuvakkeet tulevat välimuistista.
    - Pilvisynkronointiin (Apps Script) ja muihin osoitteisiin ei kosketa. */
-const VERSIO = 'konetyokalut-2';
+const VERSIO = 'konetyokalut-3';
 const YDIN = ['./', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', e => {
@@ -30,7 +30,8 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       fetch(url.href, { cache: 'no-store' })
         .then(vastaus => {
-          if (vastaus.ok) {
+          /* vain itse sovellus tallennetaan offline-kopioksi, ei muita sivuja */
+          if (vastaus.ok && /\/(index\.html)?$/.test(url.pathname)) {
             const kopio = vastaus.clone();
             caches.open(VERSIO).then(c => c.put('./', kopio));
           }

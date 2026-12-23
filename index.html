@@ -2445,7 +2445,7 @@
 
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · LEUKALASKURI · v4.16</footer>
   </div>
 
   <!-- ===================== ASETUKSET: LEUKAKORJAIN ===================== -->
@@ -2583,7 +2583,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · SP2 &amp; G55 · v4.16</footer>
   </div>
 
   <!-- ===================== ASETUKSET: SP2 ===================== -->
@@ -2708,7 +2708,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALULISTA · v4.16</footer>
   </div>
 
   <!-- ===================== ASETUKSET ===================== -->
@@ -2747,7 +2747,7 @@
       </div>
       <div id="kuSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · KIILAURA · v4.16</footer>
   </div>
 
   <div class="view" id="viewKarki">
@@ -2784,7 +2784,7 @@
       </div>
       <div id="kaSisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · KÄRKI · v4.16</footer>
   </div>
 
   <div class="view" id="viewSyva">
@@ -2821,7 +2821,7 @@
       </div>
       <div id="sySisalto"></div>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · SYVÄPORAUS · v4.16</footer>
   </div>
 
   <div class="view" id="viewTyosto">
@@ -2948,7 +2948,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖSTÖ · v4.16</footer>
   </div>
 
   <!-- ===================== KAPPALEET: TYÖKORTIT PIIRUSTUSNUMEROITTAIN ===================== -->
@@ -2989,7 +2989,7 @@
       <div id="kpLista"></div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEET · v4.16</footer>
   </div>
 
   <div class="view" id="viewKappale">
@@ -3007,7 +3007,7 @@
       </div>
     </header>
     <main id="kpKortti"></main>
-    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · KAPPALEKORTTI · v4.16</footer>
   </div>
 
   <div class="view" id="viewData">
@@ -3170,7 +3170,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · ASETUKSET · v4.16</footer>
   </div>
 
   <!-- ===================== KONEET ===================== -->
@@ -3204,7 +3204,7 @@
       </div>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · KONEET · v4.16</footer>
   </div>
 
   <!-- ===================== TYÖKALUTYYPPIEN HALLINTA ===================== -->
@@ -3236,7 +3236,7 @@
       </section>
     </main>
 
-    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · TYÖKALUTYYPIT · v4.16</footer>
   </div>
 
   <!-- ===================== TUONTI: ESIKATSELU ===================== -->
@@ -3304,7 +3304,7 @@
         </div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · TUONTI · v4.16</footer>
   </div>
 
   <!-- ===================== TYÖSTÖTIETOPANKKI JA OMAT SÄÄDÖT ===================== -->
@@ -3347,7 +3347,7 @@
         <div class="tp-rivit" id="tpRivit"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · TIETOPANKKI · v4.16</footer>
   </div>
 
 <!-- ===================== TARKISTUS ===================== -->
@@ -3367,7 +3367,7 @@
         <div class="edit-list" id="qualityList"></div>
       </section>
     </main>
-    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.15</footer>
+    <footer><span class="machine-name">NTX3000</span> · TARKISTUS · v4.16</footer>
   </div>
 
 </div>
@@ -10775,6 +10775,30 @@ function kuLuku(s) {
   return t === '' ? NaN : Number(t);
 }
 const KU_RAD = Math.PI / 180;
+/* kentät, joissa on tekstiä mutta ei kelvollista lukua ("10-", "1.2.3"): kirjain jäisi pois kutsusta ja makro käyttäisi oletusta */
+/* kutsukortin päivitys paikallaan: Kopioi-nappi säilyy samana elementtinä, muuten kentästä poistuminen
+   vaihtaisi napin kesken painalluksen eikä klikkaus menisi perille */
+function kuYlaHTML(yla, html) {
+  const t = document.createElement('div'); t.innerHTML = html;
+  const vanhat = Array.from(yla.querySelectorAll(':scope > .ku-kutsu-rivi')), uudet = t.querySelectorAll(':scope > .ku-kutsu-rivi');
+  if (!vanhat.length || vanhat.length !== uudet.length) { yla.innerHTML = html; return; }
+  Array.from(yla.childNodes).forEach(n => { if (vanhat.indexOf(n) < 0) n.remove(); });
+  let i = 0;
+  Array.from(t.childNodes).forEach(n => {
+    if (n.classList && n.classList.contains('ku-kutsu-rivi')) vanhat[i++].querySelector('.ku-kutsu').innerHTML = n.querySelector('.ku-kutsu').innerHTML;
+    else yla.insertBefore(n, vanhat[i] || null);
+  });
+}
+function kuRoska(nakId, attr) {
+  return Array.from(document.querySelectorAll('#' + nakId + ' input[' + attr + ']'))
+    .filter(i => i.value.trim() && !isFinite(kuLuku(i.value))).map(i => i.getAttribute('aria-label') || i.getAttribute(attr));
+}
+function kuRoskaHTML(r) { return '<div class="ku-tila virhe" data-roska><b>Tarkista luku</b><span>' + esc(r.join(', ')) + '</span></div>'; }
+document.addEventListener('click', e => {
+  const k = e.target.closest && e.target.closest('.ku-kopioi, .ku-kutsu');
+  const yla = k && k.closest('.tulos-yla');
+  if (yla && yla.querySelector('[data-roska]')) { e.stopPropagation(); e.preventDefault(); toast('Tarkista luku ennen kopiointia'); }
+}, true);
 function kuSin(a) { return Math.sin(a * KU_RAD); }
 function kuCos(a) { return Math.cos(a * KU_RAD); }
 function kuTan(a) { return Math.tan(a * KU_RAD); }
@@ -11414,14 +11438,15 @@ function renderKiilaura() {
 function kuPaivita() {
   const yla = document.getElementById('kuYla');
   if (!yla) return;
-  const v = kuSyotteet();
-  const o = kuLaske(v);
+  const v = kuSyotteet(), roska = kuRoska('viewKiilaura', 'data-ku');
+  const o = roska.length ? { ok: false, halytys: 0, arvot: {}, huom: [] } : kuLaske(v);
   window.__ku = o;
   const kutsu = kuKutsu(v, KU.tKutsu === 'kylla');
   window.__kuKutsu = kutsu;
   const akt = KU_KENTTA_KIRJAIN[KU.aktiivi] || '';
   let tila;
-  if (o.ok) tila = '<div class="ku-tila ok">✓ OK</div>';
+  if (roska.length) tila = kuRoskaHTML(roska);
+  else if (o.ok) tila = '<div class="ku-tila ok">✓ OK</div>';
   else if (o.halytys === 1 || o.halytys === 2) tila = '<div class="ku-tila odottaa">Puuttuu: ' + ['Xv', 'U'].concat(KU.tyyppi === 'vino' ? [] : ['Z']).concat(['Q', 'F', 'T']).filter(k => !String(KU.v[k] || '').trim()).map(k => k === 'Xv' ? 'Ø' : k).join(', ') + '</div>';
   else {
     const hh = KU_HALYTYKSET[o.halytys] || ['?', '', ''];
@@ -11433,7 +11458,7 @@ function kuPaivita() {
     : '';
   const xInp = document.querySelector('#viewKiilaura input[data-ku="X"]');
   if (xInp) xInp.placeholder = isFinite(KU.xLaskettu) ? '= ' + kuMm(KU.xLaskettu, 3).replace(',', '.') : '= Ø − työvara';
-  yla.innerHTML = '<div class="ku-kutsu-rivi"><code class="ku-kutsu copyable" id="kuKutsu">' + kuKutsuHTML(v, KU.tKutsu === 'kylla', akt) + '</code><button type="button" class="ku-kopioi" id="kuKopioi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>Kopioi</button></div>' + tila;
+  kuYlaHTML(yla, '<div class="ku-kutsu-rivi"><code class="ku-kutsu copyable" id="kuKutsu">' + kuKutsuHTML(v, KU.tKutsu === 'kylla', akt) + '</code><button type="button" class="ku-kopioi" id="kuKopioi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>Kopioi</button></div>' + tila);
   /* kartio + J: kaari päättyy turvatasolle b1 (laskettu Z:ssa), mutta reikä kapenee J:hin mennessä.
      Uran reunoilla reiän pinta on säteellä b(J) = √(c(J)² − a²): jos b1 on sen yläpuolella, kaari ei pääse pintaan. */
   KU.kaariVaje = 0;
@@ -12119,19 +12144,20 @@ function renderKarki() {
 function kaPaivita() {
   const yla = document.getElementById('kaYla');
   if (!yla) return;
-  const o = kaLaske();
+  const o = kaLaske(), roska = kuRoska('viewKarki', 'data-ka');
   const rivit = kaRivit(KA_KENTAT[KA.aktiivi] || '');
   window.__kaRivit = rivit;
   let tila;
-  if (o.halytys) {
+  if (roska.length) tila = kuRoskaHTML(roska);
+  else if (o.halytys) {
     const hh = KA_HALYTYKSET[o.halytys];
     tila = '<div class="ku-tila virhe"><b>' + (3000 + o.halytys) + ' ' + esc(hh[0]) + '</b><span>' + esc(hh[2]) + '</span></div>';
   } else if (o.puuttuu.length) tila = '<div class="ku-tila odottaa">Puuttuu: ' + o.puuttuu.join(', ') + '</div>';
   else tila = '<div class="ku-tila ok">✓ OK</div>';
   if (o.huom.length) tila += o.huom.map(x => '<div class="ku-tila huom">' + esc(x) + '</div>').join('');
-  yla.innerHTML = rivit.map((r, i) =>
+  kuYlaHTML(yla, rivit.map((r, i) =>
     '<div class="ka-kutsu-otsikko">' + r[0] + '</div><div class="ku-kutsu-rivi"><code class="ku-kutsu copyable" data-kakopioi="' + i + '">' + r[2] + '</code>' +
-    '<button type="button" class="ku-kopioi" data-kakopioi="' + i + '">' + KA_KOPIOI_SVG + 'Kopioi</button></div>').join('') + tila;
+    '<button type="button" class="ku-kopioi" data-kakopioi="' + i + '">' + KA_KOPIOI_SVG + 'Kopioi</button></div>').join('') + tila);
   const kEl = document.getElementById('kaKorjain');
   if (kEl) {
     const kr = o.kr;
@@ -12140,7 +12166,7 @@ function kaPaivita() {
   }
   const tEl = document.getElementById('kaTulos');
   if (!tEl) return;
-  if (!isFinite(o.z31) && !isFinite(o.x33)) { tEl.innerHTML = ''; return; }
+  if (roska.length || (!isFinite(o.z31) && !isFinite(o.x33))) { tEl.innerHTML = ''; return; }
   const rivi = (nimi, arvo, lisa) => '<div class="ku-rivi"><span>' + nimi + '</span><b>' + arvo + '</b>' + (lisa ? '<em>' + lisa + '</em>' : '') + '</div>';
   const g = KA.pakka === '1' ? 'G54' : 'G55';
   let h = '<div class="section-label">Makron laskenta (konekoordinaatit)</div><div class="result-card ku-lista">';
@@ -12567,7 +12593,7 @@ function renderSyva() {
       '<ol><li>Paikoita X / C reiän kohdalle</li><li>Z I-tasolle (makro tekee sen myös itse pikaliikkeellä)</li><li>G65 poraa reiän heti ja palaa I-tasolle</li><li>Ei G67:ää</li></ol>' +
       '<pre class="sy-malli">G00 X0. C0.\nG00 Z10.\nG65 P8960 Z-150. R-20. F0.05\nM05</pre>' :
       '<ol><li>Z I-tasolle ennen G66:ta – ensimmäinen paikoitus ajetaan ennen makroa</li><li>G66 ei poraa vielä mitään</li><li>Jokainen paikoitus sen jälkeen poraa reiän ja palaa I-tasolle</li><li>G67 viimeisen reiän jälkeen – ennen C-kääntöä ja muita liikkeitä</li></ol>' +
-      '<pre class="sy-malli">G00 Z10.\nG66 P8960 Z-150. R-20. F0.05\nG00 X0. C0.    (REIKA 1)\nG00 C90.       (REIKA 2)\nG00 C180.      (REIKA 3)\nG67\nM05</pre>') +
+      '<pre class="sy-malli">G00 Z10.\nG66 P8960 Z-150. R-20. F0.05\nG00 X0.        (REIKA 1)\nG00 X40.       (REIKA 2)\nG67\nM05</pre>') +
     '</details></div>';
   h += '<div class="tyg"><div class="tyg-otsikko"><span>Reikä</span></div>' +
     syRivi('Z', 'Z', 'Reiän pohja', 'mm', '') +
@@ -12590,17 +12616,19 @@ function renderSyva() {
 function syPaivita() {
   const yla = document.getElementById('syYla');
   if (!yla) return;
-  const o = syLaske();
+  const o = syLaske(), roska = kuRoska('viewSyva', 'data-sy');
+  if (roska.length) o.ok = false;
   const rivit = syRivit(SY.aktiivi && SY.aktiivi !== 'n' ? SY.aktiivi : '');
   window.__syRivit = rivit;
   let tila;
-  if (o.halytys) { const hh = SY_HALYTYKSET[o.halytys]; tila = '<div class="ku-tila virhe"><b>' + (3000 + o.halytys) + ' ' + esc(hh[0]) + '</b><span>' + esc(hh[2]) + '</span></div>'; }
+  if (roska.length) tila = kuRoskaHTML(roska);
+  else if (o.halytys) { const hh = SY_HALYTYKSET[o.halytys]; tila = '<div class="ku-tila virhe"><b>' + (3000 + o.halytys) + ' ' + esc(hh[0]) + '</b><span>' + esc(hh[2]) + '</span></div>'; }
   else if (o.puuttuu.length) tila = '<div class="ku-tila odottaa">Puuttuu: ' + o.puuttuu.join(', ') + '</div>';
   else tila = '<div class="ku-tila ok">✓ OK</div>';
   if (SY.tapa !== 'yksi') tila += '<div class="ku-tila huom">Muista G67 viimeisen reiän jälkeen</div>';
-  yla.innerHTML = rivit.map((r, i) =>
+  kuYlaHTML(yla, rivit.map((r, i) =>
     (r[0] ? '<div class="ka-kutsu-otsikko">' + r[0] + '</div>' : '') + '<div class="ku-kutsu-rivi"><code class="ku-kutsu copyable" data-sykopioi="' + i + '">' + r[2] + '</code>' +
-    '<button type="button" class="ku-kopioi" data-sykopioi="' + i + '">' + KA_KOPIOI_SVG + 'Kopioi</button></div>').join('') + tila;
+    '<button type="button" class="ku-kopioi" data-sykopioi="' + i + '">' + KA_KOPIOI_SVG + 'Kopioi</button></div>').join('') + tila);
   syPaivitaKuva();
   const tEl = document.getElementById('syTulos');
   if (!tEl) return;
@@ -12692,6 +12720,7 @@ function syEsiAlusta(o) {
 const SY_KUVA_TEKSTI = { Z: 'Reiän pohja', R: 'Alkureiän pohja', F: 'Työsyöttö', S: 'Työkierrokset', E: 'Sisään alkureikään', K: 'Ulosveto', D: 'Aloitus- ja lopetuskierrokset', H: 'Nosto pohjasta', I: 'Turva-asema' };
 function syKuvaGeo() {
   const o = syLaske();
+  if (![o.Z, o.R, o.I, o.H].every(isFinite)) o.ok = false;
   const Z = o.ok ? o.Z : -150, R = o.ok ? o.R : -20, I = o.ok ? o.I : 10, Hn = o.ok ? o.H : 1;
   const xO = 222, xZ = 40, s = (xO - xZ) / Math.max(1, -Z);
   const xR = R < 0 ? Math.min(xO - 10, Math.max(xZ + 40, xO + R * s)) : xO;
@@ -14340,6 +14369,10 @@ function npSulje() {
   document.body.classList.remove('numpad-auki');
   npKentta = null;
 }
+/* sulku vasta napautuksen jälkeen: sivu lyhenee ja voi hypätä, jolloin napautus menisi napin ohi */
+function npSuljeViiveella() {
+  setTimeout(() => { if (npKentta && !npOnNumerokentta(document.activeElement)) npSulje(); }, 120);
+}
 /* vieritä kenttä näkyviin näppäimistön yläpuolelle */
 function npNaytaKentta(el) {
   requestAnimationFrame(() => {
@@ -14353,7 +14386,7 @@ function npNaytaKentta(el) {
 document.addEventListener('focusin', e => {
   const el = e.target;
   if (npOnNumerokentta(el) && npKaytossa()) { npValmistele(el); npAvaa(el); }
-  else if (npKentta && el !== npKentta) npSulje();
+  else if (npKentta && el !== npKentta) npSuljeViiveella();
 });
 document.addEventListener('focusout', e => {
   const el = e.target;
@@ -14363,9 +14396,7 @@ document.addEventListener('focusout', e => {
     el.dataset.npMuokattu = '';
     el.dispatchEvent(new Event('change', { bubbles: true }));
   }
-  setTimeout(() => {
-    if (!npOnNumerokentta(document.activeElement)) npSulje();
-  }, 0);
+  npSuljeViiveella();
 });
 
 function npAseta(el, arvo, kursori) {
