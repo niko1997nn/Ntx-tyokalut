@@ -6,7 +6,6 @@ Nikon NTX3000-käyttäjäsovellus. Vastaa suomeksi, lyhyesti. Sovelluksessa ei p
 - Yksi tiedosto `index.html` (~15 000 riviä, ~880 kt): kaikki CSS ja JS samassa, ei build-vaihetta. Ainoa ulkoinen kirjasto ZXing (jsdelivr) viivakoodiskannerin varalle.
 - `sw.js` network-first sivuille, `manifest.webmanifest`, `icons/`. GitHub Pages: https://niko1997nn.github.io/Ntx-tyokalut/
 - Repo on JULKINEN. `index.html` on sanitoitu versio yksityisestä masterista (`C:\Työkalut\Konetyokalut.html`), jossa vakiossa `OMAT_ASETUKSET` on synkkaosoite ja tunnus. Julkaisu: skill `julkaise-konetyokalut`. Salaisuuksien tarkistus: `CLAUDE.local.md` (ei repossa).
-- `ntx3000-tyokalut-4.html` on vanha versio, ei käytössä.
 
 ## Tallennus ja synkka
 - `localStorage`, avaimet `ntx_*`. `store.set` merkitsee muutoksen ja ajastaa lähetyksen.
